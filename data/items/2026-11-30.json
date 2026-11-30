@@ -1,0 +1,199 @@
+[
+  {
+    "analysis": {
+      "action": "阅读原文并整理代码数据供应链与定价要点，作为 Coding/Agent 研究背景资料存档",
+      "confidence": 4,
+      "importance": 4,
+      "reason": "编程训练数据市场是当前代码模型与 Coding Agent 竞争的核心环节，该报道提供前沿实验室采购实践的一手梳理，契合用户对 Coding/Agent 的偏好；来源为业内知名博客，有原始链接，但属二手综述，可信度中高而非最高。；今日新内容偏少，从近期缓存中补入供回看。",
+      "summary_cn": "Latent Space 的 AINews 深入探讨了正在爆发的编程数据市场，揭示前沿实验室如何采购训练数据。文章聚焦代码数据作为 Coding Agent 与模型训练关键燃料的供应链，涉及数据采集、许可、定价与买方需求结构，为理解代码模型竞争壁垒与数据合规风险提供了稀缺视角，对研究 Coding 与 Agent 方向者具参考价值。",
+      "tags": [
+        "Coding",
+        "数据市场",
+        "训练数据",
+        "Agent",
+        "模型训练"
+      ]
+    },
+    "backfilled_from_cache": true,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-11-28T03:45:59Z",
+    "raw_summary": "November 27, 2026 — How frontier labs buy training data.",
+    "related_items": [],
+    "source": "Latent Space",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "[AINews] Inside the exploding Coding Data Market",
+    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market"
+  },
+  {
+    "analysis": {
+      "action": "可读",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "来自 Latent Space 播客、有原始链接，可信度中上；揭示训练数据独家性与折扣机制，有助于理解模型训练成本与供应链，但非 Agent/Coding/RAG/Eval 核心技术，仅适度重要性。；今日新内容偏少，从近期缓存中补入供回看。",
+      "summary_cn": "Latent Space 播客对话 G2i 创始人 Gabe Greenberg，深入 AI 训练数据市场：前沿实验室可为独家数据付溢价，或选择可被其他实验室共享的折扣数据；并拆解小型试点订单如何逐步扩大为规模化采购。内容偏商业与数据供应链视角，对理解模型训练的成本结构与数据采购策略有参考价值。",
+      "tags": [
+        "训练数据",
+        "数据市场",
+        "AI 商业",
+        "数据采购",
+        "播客"
+      ]
+    },
+    "backfilled_from_cache": true,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 4,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 2,
+    "published_at": "2026-11-27T22:19:18Z",
+    "raw_summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
+    "related_items": [],
+    "source": "Latent Space",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+    "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i"
+  },
+  {
+    "analysis": {
+      "action": "read",
+      "confidence": 3,
+      "importance": 3,
+      "reason": "来自 Simon Willison 官方博客，转述本人播客观点，涉及 Coding Agent 对工程实践的影响，贴合用户偏好；但属访谈性观点讨论，非技术实证，且为二手转述，故可信度封顶 3、重要性中等，建议阅读原文。",
+      "summary_cn": "Simon Willison 在 Lenny 播客中指出编码智能体普及后「写代码」这一环节正被替代，但工程师在其他方面的技能仍然关键：判断可构建性、取舍、性能与安全。他给出一位非技术者能否独立做出可交付软件的怀疑，并列出游戏化、护城河消失、工作转向管理等多个话题。",
+      "tags": [
+        "Coding Agent",
+        "软件工程",
+        "职业影响",
+        "Simon Willison",
+        "播客"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "tool",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-11-29T23:58:09Z",
+    "raw_summary": "<p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong></p>\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April</a>. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>\n<p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>\n<blockquote>\n<p>There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]</p>\n<p>But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.</p>\n</blockquote>\n<p>We covered a whole lot of ground in the episode. Here's <a href=\"https://www.youtube.com/watch?v=izuAcwXLDso\">the YouTube version</a>:</p>\n<p> </p>\n\n<p>Here's a Claude-assisted index of other interesting topics we covered:</p>\n<ul>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=437s\">7:17</a> AI mania</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=660s\">11:00</a> The game that got fun overnight</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=873s\">14:33</a> Maybe robots don't need world models</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1035s\">17:15</a> Finding the beep in the box</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1358s\">22:38</a> Advice for building a game: Three.js, mobile-friendly, and Robot Love</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1694s\">28:14</a> The default moat is gone</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2058s\">34:18</a> Deep Blue: it doesn't get easier, you just get faster</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2230s\">37:10</a> The job is management now</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2426s\">40:26</a> Has any career been upended this quickly?</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2539s\">42:19</a> Mathematicians are having it worse</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2673s\">44:33</a> OpenAI accidentally hacking Hugging Face</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2965s\">49:25</a> The million fridges problem</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3179s\">52:59</a> The Challenger disaster that didn't happen: prompt injection</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3478s\">57:58</a> Predictions for 2027: speed</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3669s\">1:01:09</a> Recursive self-improvement is already happening</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3889s\">1:04:49</a> Agents don't have agency</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3992s\">1:06:32</a> Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe)</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=4099s\">1:08:19</a> Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)</li>\n<li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=4208s\">1:10:08</a> Prediction check: kākāpō will have an outstanding breeding season (spectacular)</li>\n</ul>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/prompt-injection\">prompt-injection</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/deep-blue\">deep-blue</a>, <a href=\"https://simonwillison.net/tags/november-2025-inflection\">november-2025-inflection</a></p>",
+    "related_items": [],
+    "source": "Simon Willison AI",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast"
+  },
+  {
+    "analysis": {
+      "action": "read",
+      "confidence": 3,
+      "importance": 3,
+      "reason": "来自个人技术博客的实践观察，有完整对话记录但无官方基准，属中等可信；观点对 Agent 工具链与代码化生成工作流有参考价值，与 Coding/Agent 偏好相关，可适度提升重要性，建议阅读了解趋势。；今日新内容偏少，从近期缓存中补入供回看。",
+      "summary_cn": "Simon Willison 观察到 2026 下半年前沿 LLM 在视觉推理与设计能力显著提升，主张让文本模型直接生成 SVG 等代码化图像，而非用文生图模型。他以 Gemini 4 Neon 制作 Kākāpō 保护海报为例，经多轮迭代修正文字排版与细节，成品质量良好；关键在于图像由代码定义，可精确编辑、避免文生图迭代的随机失真。",
+      "tags": [
+        "LLM视觉推理",
+        "代码生成",
+        "AI设计",
+        "Gemini",
+        "SVG",
+        "工作流"
+      ]
+    },
+    "backfilled_from_cache": true,
+    "category": "tool",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-11-28T17:45:40Z",
+    "raw_summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p>\n<h4 id=\"poster-design-with-gemini-4-neon\">Poster design with Gemini 4 Neon</h4>\n<p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p>\n<blockquote>\n<p><code>Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design</code></p>\n</blockquote>\n<p>It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.</p>\n<blockquote>\n<p><code>Make the kakapo a bit more realistic, especially the face (image search for references)</code></p>\n</blockquote>\n<p>Then:</p>\n<blockquote>\n<p>[IMAGE] <code>The text here doesn't fit the pill, fix it</code></p>\n</blockquote>\n<p>And:</p>\n<blockquote>\n<p>[IMAGE 2], [IMAGE 3] <code>Also these</code></p>\n</blockquote>\n<p><a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F0ee45eec7763782019cd20f571e4a7be\">Here's the full transcript</a>, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.</p>\n<p>The end result is pretty solid:</p>\n<p><img alt=\"Retro-style illustrated conservation poster in cream, dark teal, orange and yellow. Header text: &quot;★ AOTEAROA NEW ZEALAND • TAONGA CONSERVATION ★&quot;, large title &quot;KĀKĀPŌ&quot;, banner &quot;RECOVERY PROGRAMME • PROTECT THE NIGHT PARROT&quot;. Centre: a plump green kākāpō with a grey beak and whiskered face perched on a branch with red rimu berries, in front of concentric orange and yellow rings on a starry night-sky arch, with curved text &quot;★ STRIGOPS HABROPTILUS • WORLD'S ONLY FLIGHTLESS NOCTURNAL PARROT ★&quot;. Orange starburst badge: &quot;2026 RECORD 325 BIRDS ALIVE UP FROM 51&quot;. Three stats below: &quot;1995 → 2026 51 TO 325 75-YEAR POPULATION HIGH&quot;, &quot;2026 RIMU MAST 90 CHICKS SINGLE-SEASON RECORD&quot;, &quot;PREDATOR-FREE 3 ISLANDS WHENUA HOU • PUKENUI • TE KĀKAHU&quot;. Footer banner: &quot;ADOPT A KĀKĀPŌ • KEEP SANCTUARIES WILD&quot;, &quot;DOC TE PAPA ATAWHAI &amp; NGĀI TAHU • DOC.GOVT.NZ/KAKAPO&quot;.\" src=\"https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp\" /></p>\n<p>AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are <a href=\"https://www.theguardian.com/world/2026/jan/13/nz-kakapo-mating-season\">essential for the breeding season</a>.</p>\n<p>Whether or not you like the poster, the key thing about it is that <em>everything is editable</em>. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or <a href=\"https://boxy-svg.com/app\">Boxy SVG</a> and edit it visually.</p>\n<h4 id=\"it-s-not-just-svg\">It's not just SVG</h4>\n<p>I have a <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle/\">well documented fondness</a> for SVG generation, but it's not the only game in town.</p>\n<p>A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.</p>\n<p>One of the reasons <a href=\"https://simonwillison.net/2026/Oct/28/vibe-game-development/\">vibe game development has exploded</a> recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.</p>\n<p>Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.</p>\n<h4 id=\"in-comparison-to-image-models\">In comparison to image models</h4>\n<p>Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.</p>\n<p>They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.</p>\n\n<p>They are also inherently <em>flat</em>. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.</p>\n\n<p><strong>Update</strong>: There has been innovation here that I was unaware of when I wrote this article. <a href=\"https://ideogram.ai/models/4.0/\">Ideogram 4.0</a> for example claims \"bounding-box layout control\" through structured JSON prompting.</p>\n\n<p>Images created through generated code solve all of those problems.</p>\n<p>If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet.</p>\n<h4 id=\"i-thought-anthropic-was-at-a-disadvantage\">I thought Anthropic was at a disadvantage</h4>\n<p>After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.</p>\n<p>OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now <a href=\"https://deepmind.google/models/gemini-omni/\">Omni</a>, OpenAI <a href=\"https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation\">sunset Sora</a>.</p>\n<p>The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.</p>\n<p>These days Claude can quite happily churn out visually compelling presentations and website designs, and <a href=\"https://claude.com/product/design\">Claude Design</a> provides a full design system platform. All built around code-driven images!</p>\n<p>This feels like another variant of the <a href=\"https://en.wikipedia.org/wiki/Bitter_lesson\">bitter lesson</a>: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.</p>\n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/design\">design</a>, <a href=\"https://simonwillison.net/tags/svg\">svg</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/gemini\">gemini</a>, <a href=\"https://simonwillison.net/tags/text-to-image\">text-to-image</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a></p>",
+    "related_items": [],
+    "source": "Simon Willison AI",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+  },
+  {
+    "analysis": {
+      "action": "ignore",
+      "confidence": 5,
+      "importance": 1,
+      "reason": "GitHub 官方 Release 可信度高，但内容为纯依赖版本 bump 的补丁发版，无新功能、无 API 变化、无 Agent/RAG/Eval 相关实质信息，对行业与开发者决策几乎无参考价值，不值得收录。；常规版本/依赖更新降噪。",
+      "summary_cn": "Vercel AI SDK 发布 @ai-sdk/zai 3.0.60 补丁版本，仅更新依赖：@ai-sdk/provider-utils 升至 5.0.86、@ai-sdk/openai-compatible 升至 3.0.97，无功能变更或 API 调整，属常规维护性发版，对使用 Z.ai 适配器的开发者影响极小。",
+      "tags": [
+        "Vercel AI SDK",
+        "Z.ai",
+        "依赖更新",
+        "补丁版本"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-11-30T00:46:46Z",
+    "raw_summary": "<h3>Patch Changes</h3>\n<ul>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/743e15b5f5ae46b2365b56a66efc94fd0ce35d93\"><tt>743e15b</tt></a>]\n<ul>\n<li>@ai-sdk/provider-utils@5.0.86</li>\n<li>@ai-sdk/openai-compatible@3.0.97</li>\n</ul>\n</li>\n</ul>",
+    "related_items": [],
+    "source": "Vercel AI SDK Releases",
+    "source_kind": "github",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "@ai-sdk/zai@3.0.60",
+    "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.60"
+  },
+  {
+    "analysis": {
+      "action": "ignore",
+      "confidence": 5,
+      "importance": 1,
+      "reason": "官方 GitHub 发布页可信度高，但内容仅为补丁级依赖 bump，无功能、API 或行为变化，也不涉及 Agent、Coding、RAG、Eval 或 Reasoning 的实质进展，信息价值接近于零，无需关注或跟进。；常规版本/依赖更新降噪。",
+      "summary_cn": "Vercel AI SDK 发布 @ai-sdk/xai@5.0.53 补丁版本，仅为常规依赖更新：内部将 @ai-sdk/provider-utils 升级至 5.0.86，无新增功能、无 API 变更、无性能或行为改动。对使用 xAI 模型的 Agent/Coding 应用无实质影响，可按例行维护节奏升级。",
+      "tags": [
+        "Vercel AI SDK",
+        "xAI",
+        "依赖更新",
+        "发布公告"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-11-30T00:46:45Z",
+    "raw_summary": "<h3>Patch Changes</h3>\n<ul>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/743e15b5f5ae46b2365b56a66efc94fd0ce35d93\"><tt>743e15b</tt></a>]\n<ul>\n<li>@ai-sdk/provider-utils@5.0.86</li>\n</ul>\n</li>\n</ul>",
+    "related_items": [],
+    "source": "Vercel AI SDK Releases",
+    "source_kind": "github",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "@ai-sdk/xai@5.0.53",
+    "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.53"
+  }
+]
