@@ -1,0 +1,63 @@
+{
+  "archive_path": "data/items/2026-12-07.json",
+  "backfill_items": 0,
+  "candidates_new": 12,
+  "candidates_selected": 8,
+  "candidates_total": 42,
+  "content_health": "ok",
+  "estimated_llm_tokens": 8000,
+  "fallback_items": 0,
+  "fallback_lookback_used": true,
+  "health_reasons": [
+    "新内容偏少，已自动把回看窗口扩展到 72 小时。",
+    "信息源抓取异常：失败 3 个，警告 1 个。"
+  ],
+  "llm_failed": 0,
+  "llm_planned": 8,
+  "llm_succeeded": 8,
+  "lookback_hours": 72,
+  "low_quality_release_items": 2,
+  "low_quality_release_ratio": 0.25,
+  "manual_items": 0,
+  "must_read_items": 2,
+  "output_items": 8,
+  "output_path": "notes/daily/2026-12-07.md",
+  "quality_needs_review": false,
+  "quality_score": 89,
+  "quality_signals": {
+    "backfill_items": 0,
+    "fallback_lookback_used": true,
+    "low_quality_release_items": 2,
+    "low_quality_release_ratio": 0.25,
+    "min_daily_items": 8,
+    "must_read_items": 2,
+    "output_items": 8,
+    "source_warnings": 1,
+    "sources_failed": 3
+  },
+  "rss_items": 42,
+  "source_adjustments": {
+    "Google Cloud AI and Machine Learning Blog": 6,
+    "Hugging Face Blog": 6,
+    "Latent Space": 5,
+    "OpenAI News": 9,
+    "OpenAI Node SDK Releases": 2,
+    "Simon Willison AI": 5,
+    "Vercel AI SDK Releases": 2,
+    "Vercel Changelog": 6,
+    "arXiv cs.AI": 6,
+    "arXiv cs.CL": 6
+  },
+  "source_failures": [
+    "arXiv cs.CL",
+    "arXiv cs.AI",
+    "arXiv cs.LG"
+  ],
+  "source_warning_names": [
+    "LangChain Changelog"
+  ],
+  "source_warnings": 1,
+  "sources_failed": 3,
+  "sources_success": 23,
+  "sources_total": 26
+}
