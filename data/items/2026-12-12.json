@@ -1,6 +1,49 @@
 [
   {
     "analysis": {
+      "action": "立即查看",
+      "confidence": 5,
+      "importance": 5,
+      "reason": "官方 GitHub Release，来源可信度高；新增 GPT-6.3 Astra 新模型与持久 reasoning 工具、Responses 多模态能力，对 Agent 与 Reasoning 应用开发影响大，属需尽快跟进的一手信息。；已合并同事件来源：OpenAI Python SDK Releases。",
+      "summary_cn": "OpenAI Python SDK 发布 v3.67.0，在 Responses 与 Chat Completions 中新增 GPT-6.3 Astra 模型，并加入持久的 reasoning 与 clock 工具、托管及客户端视频读取、Responses 音频输入与 WebSocket 音频缓冲、三个医疗健康模型，以及组织与项目的文本水印设置。另有若干示例与固定 schema 常量的清理修复。",
+      "tags": [
+        "OpenAI",
+        "SDK",
+        "GPT-6.3",
+        "Responses API",
+        "Reasoning",
+        "多模态"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-11T19:46:27Z",
+    "raw_summary": "<h2><a href=\"https://github.com/openai/openai-python/compare/v3.66.0...v3.67.0\">3.67.0</a> (2026-12-11)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> add GPT-6.3 Astra to Responses and Chat Completions (<a href=\"https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789\">ecdc740</a>)</li>\n<li><strong>api:</strong> add hosted and client-side video reads (<a href=\"https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789\">ecdc740</a>)</li>\n<li><strong>api:</strong> add organization and project text watermarking settings (<a href=\"https://github.com/openai/openai-python/issues/4398\">#4398</a>) (<a href=\"https://github.com/openai/openai-python/commit/9a64cf702e6b0b450aacb4a4d203071830960248\">9a64cf7</a>)</li>\n<li><strong>api:</strong> add persistent reasoning and clock tools to Responses (<a href=\"https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789\">ecdc740</a>)</li>\n<li><strong>api:</strong> add Responses audio inputs and WebSocket audio buffering (<a href=\"https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789\">ecdc740</a>)</li>\n<li><strong>api:</strong> add three Healthcare models for Responses (<a href=\"https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789\">ecdc740</a>)</li>\n<li><strong>api:</strong> expose image model IDs in responses (<a href=\"https://github.com/openai/openai-python/issues/4391\">#4391</a>) (<a href=\"https://github.com/openai/openai-python/commit/5c20f8bd4d071acec2af5d793534944cd8c0b201\">5c20f8b</a>)</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>api:</strong> clarify invite roles and image context compression (<a href=\"https://github.com/openai/openai-python/issues/4390\">#4390</a>) (<a href=\"https://github.com/openai/openai-python/commit/2441cae4ec82c44782dfb392c57818489028784a\">2441cae</a>)</li>\n<li><strong>api:</strong> fix the Ruby ChatKit thread deletion example (<a href=\"https://github.com/openai/openai-python/issues/4388\">#4388</a>) (<a href=\"https://github.com/openai/openai-python/commit/f808e42350113d7b83caec95d66f34b0c104656e\">f808e42</a>)</li>\n<li><strong>api:</strong> mask the signing secret in the external storage example (<a href=\"https://github.com/openai/openai-python/issues/4385\">#4385</a>) (<a href=\"https://github.com/openai/openai-python/commit/606208213935df7e5c6cea1f23547fc78d42bb9f\">6062082</a>)</li>\n<li><strong>api:</strong> use native constants for fixed schema values (<a href=\"https://github.com/openai/openai-python/issues/4389\">#4389</a>) (<a href=\"https://github.com/openai/openai-python/commit/687d4edfbe0b5a433a562b3ab9e5a1a77e7509c2\">687d4ed</a>)</li>\n<li><strong>api:</strong> use native constants for more fixed schema values (<a href=\"https://github.com/openai/openai-python/issues/4396\">#4396</a>) (<a href=\"https://github.com/openai/openai-python/commit/cdf455a50c579c4a5ee279d627a138828e1db2b3\">cdf455a</a>)</li>\n</ul>",
+    "related_items": [
+      {
+        "confidence": 5,
+        "importance": 3,
+        "source": "OpenAI Python SDK Releases",
+        "source_tier": 1,
+        "title": "v3.68.0",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0"
+      }
+    ],
+    "source": "OpenAI Python SDK Releases",
+    "source_kind": "github",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "v3.67.0",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0"
+  },
+  {
+    "analysis": {
       "action": "read_paper",
       "confidence": 4,
       "importance": 5,
@@ -66,6 +109,41 @@
     "source_tier": 1,
     "title": "Can Weight-Space Programming Misalign LLMs?",
     "url": "https://arxiv.org/abs/2612.15908"
+  },
+  {
+    "analysis": {
+      "action": "阅读原文并跟踪官方模型页与定价，评估 Terminal-Bench 与 persistent reasoning 在 Coding/Agent 场景中的落地价值。",
+      "confidence": 4,
+      "importance": 5,
+      "reason": "旗舰模型发布且涉及 Reasoning、Coding 基准、成本效率与持久推理能力，与用户关注的 Agent/Coding/Reasoning 高度相关；来源为知名博客并附官方链接与文档，可信度较高，但基准多为厂商自报，第三方评价仍存分歧，故置信度定为 4。",
+      "summary_cn": "Simon Willison 介绍 OpenAI 发布 GPT-6.3 Astra，称其可能是 2026 年最后一款旗舰模型。OpenAI 自报 Terminal-Bench 4.1 成绩超过 Gemini 4 Neon 与 Claude Fable 5.2，且每任务成本仅约后者十分之一。Artificial Analysis 认为 Fable 5.2 Max 仍领先约 1 分，但该领先以每任务多消耗约 23 万输出 token 为代价。OpenAI 为 Plus/Pro/Business 用户将使用额度提升 3 倍，API 速度提升 25%；新模型还支持音频、基于工具的 Video 理解及最长 24 小时的 persistent reasoning 模式。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "模型发布",
+        "Benchmark",
+        "Reasoning",
+        "多模态",
+        "Agent"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "tool",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 6,
+    "published_at": "2026-12-11T22:30:41Z",
+    "raw_summary": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p>\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p>\n<p>OpenAI's self-reported benchmarks are strong:</p>\n<blockquote>\n<p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.</p>\n</blockquote>\n<p>Artificial Analysis still <a href=\"https://x.com/ArtificialAnlys/status/2131467789378683090\">rate Fable 5.2 Max a point ahead of GPT 6. Astra Max</a>, but with this note about the cost:</p>\n<blockquote>\n<p>GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead</p>\n</blockquote>\n<p>And notably for OpenAI subscribers and API users:</p>\n<blockquote>\n<p>We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.</p>\n</blockquote>\n<p>A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks.</p>\n<p>The model is also multi-modal beyond just image inputs. From <a href=\"https://developers.openai.com/api/docs/models/gpt-6.3-astra\">the new model page</a>:</p>\n<blockquote>\n<p>In the Responses API, you can send <a href=\"https://developers.openai.com/api/docs/guides/audio-understanding\">audio</a> directly, use the <a href=\"https://developers.openai.com/api/docs/guides/tools-video-understanding\">video understanding tool</a> to inspect a recording, or use <a href=\"https://developers.openai.com/api/docs/guides/persistent-reasoning\">persistent reasoning</a> to let Astra work toward a goal across multiple tool calls.</p>\n</blockquote>\n<p>Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new <code>video_read_call</code> tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded <code>audio/wav</code> audio data.</p>\n<p>That persistent reasoning mode lets you run <em>really</em> long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion:</p>\n<pre><code>reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}}\n</code></pre>\n<p>I <a href=\"https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F3d3d7376c24ed5cdf837906de6811c81#response-4\">ran some pelicans</a> at low, medium, high, xhigh, and max. Here's xhigh and max:</p>\n<div style=\"display: flex;\">\n  <img alt=\"A colorful cartoon illustration of a white pelican with an enormous yellow and orange beak riding a red bicycle to the right. A red scarf flutters behind it, and its dark-tipped wing grips the handlebars next to a little golden bell. Its long orange legs reach down to the pedals, with the nearer foot on the lower pedal. A circular seaside backdrop features a turquoise sky and sea, a yellow sun, white clouds and distant birds. The illustration has thick dark blue outlines against a cream background.\" src=\"https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp\" />\n  <img alt=\"A slightly different version of the same cartoon pelican riding a red bicycle. The pelican is plumper, with a larger eye, a deeper orange beak pouch, a white wingtip gripping the handlebars and two ends of its red scarf streaming behind it. The bicycle has lost its red mudguards and has a more curved frame. The pedaling position is reversed, with the nearer foot now on the upper pedal. There's a layering error where the back foot and pedal are drawn in front of the rear wheel when they should be behind it.\" src=\"https://static.simonwillison.net/static/2026/astra-6.3-max.webp\" />\n</div>\n\n<p>I really like the illustration style here (<a href=\"https://static.simonwillison.net/static/2026/openai-pelicans-november-2026.html\">previous OpenAI models for comparison</a>). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort.</p>\n<p>Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is <a href=\"https://twitter.com/sharifshameem/status/2131470229683548483\">this recreated video</a> of the Sutro Baths in San Francisco, manifested by Sharif Shameem.\n\n    <p><small></small>Via <a href=\"https://news.ycombinator.com/item?id=50857431\">Hacker News</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/pelican-riding-a-bicycle\">pelican-riding-a-bicycle</a>, <a href=\"https://simonwillison.net/tags/llm-release\">llm-release</a>, <a href=\"https://simonwillison.net/tags/gpt\">gpt</a></p>",
+    "related_items": [],
+    "source": "Simon Willison AI",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "GPT-6.3 Astra",
+    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra"
   },
   {
     "analysis": {
@@ -168,6 +246,39 @@
   },
   {
     "analysis": {
+      "action": "mark_for_review",
+      "confidence": 5,
+      "importance": 4,
+      "reason": "官方博客一手信息，可信度高；涉及 Agent 框架头部项目的融资与托管 Agent 课程，契合用户对 Agent 方向的偏好，具备生态走向参考价值，但内容偏公司动态而非技术细节，故重要性定为 4 而非 5。",
+      "summary_cn": "LangChain 官方博客 11 月通讯宣布完成 3 亿美元 C 轮融资，由 CapitalG 领投；同期将举办 Harrison 主讲的 Agent 未来线上活动，并在 LangChain Academy 推出 Managed Agents 新课程。该消息反映 Agent 平台化与托管化趋势，对关注 Agent 工程化与框架生态的开发者具有参考价值。",
+      "tags": [
+        "LangChain",
+        "Agent",
+        "融资",
+        "Managed Agents",
+        "框架生态"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-12T00:42:46Z",
+    "raw_summary": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
+    "related_items": [],
+    "source": "LangChain Blog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter"
+  },
+  {
+    "analysis": {
       "action": "值得关注并试用于数据团队 Agent 工作流",
       "confidence": 5,
       "importance": 4,
@@ -203,151 +314,59 @@
   },
   {
     "analysis": {
-      "action": "read",
-      "confidence": 4,
+      "action": "阅读并在需要新模型或音频/视频能力时升级 SDK，评估持久化推理与时钟工具对现有 Agent 流程的适配。",
+      "confidence": 5,
       "importance": 4,
-      "reason": "来自arXiv的完整论文，含明确方法与可审计评测指标，属RAG与时序推理交叉方向，直接命中用户对RAG/Eval/Reasoning的偏好；其\"按证据义务分配槽位\"的思路对复杂多跳时序检索有可借鉴价值，值得精读方法细节。",
-      "summary_cn": "arXiv新论文ChronoRAG-G针对时序问答中检索丢失实体、指标或时间段的失败模式，将问题转化为有序的证据义务（每条义务对应一个必需答案事实），并在检索、分配、落地过程中保持稳定的槽位身份。其GTCC图结构存储带链接的时序记录与溯源信息，配合时序与语义兼容性检查、槽位保持分配和单次有界纠错生成答案。在480份财报电话会议转录的1005个问题上达80.70%审计准确率、95.92%严格槽位覆盖率。",
+      "reason": "来源为官方 GitHub Release，可信度高；涉及新模型 GPT-6.3 Astra 与持久化推理、音频等多模态能力，与用户关注的 Reasoning、Agent 方向相关，但属于 SDK 变更日志而非模型发布公告，细节有限，故重要性为 4。；已合并同事件来源：OpenAI Node SDK Releases。",
+      "summary_cn": "OpenAI Node SDK 发布 v7.73.0，为 Responses 与 Chat Completions 新增 GPT-6.3 Astra 模型，并加入托管与客户端视频读取、持久化推理与时钟工具、Responses 音频输入与 WebSocket 音频缓冲、三个医疗健康模型及组织/项目文本水印设置。属官方 SDK 版本更新，对使用该 SDK 的开发者有直接集成影响。",
       "tags": [
-        "RAG",
-        "Temporal Reasoning",
-        "Graph RAG",
-        "QA",
-        "Eval"
+        "OpenAI",
+        "Node SDK",
+        "GPT-6.3 Astra",
+        "Responses API",
+        "Reasoning",
+        "多模态"
       ]
     },
     "backfilled_from_cache": false,
-    "category": "paper",
+    "category": "repo",
     "force_high": false,
     "heuristic_score": 5,
     "manual_input": false,
     "manual_source": null,
     "manual_tags": [],
-    "preference_score": 8,
-    "published_at": "2026-12-11T05:00:00Z",
-    "raw_summary": "arXiv:2612.15511v1 Announce Type: new \nAbstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical values that remain valid for different periods. ChronoRAG-G converts a question into ordered evidence obligations, where each obligation names one required answer fact, and preserves a stable slot identity for that fact through retrieval, allocation, and grounding. Its Graph Temporal Context Corpus (GTCC) stores linked temporal records, stable identities, provenance, and unresolved alternatives. The graph structure organizes relational and temporal context, while the frozen path expands underfilled obligations through additional dense retrieval rather than unrestricted graph traversal. Temporal and semantic compatibility checks, slot-preserving allocation, structured generation, and a single bounded correction step then produce the answer. On 1,005 questions over 480 updated earnings-call transcripts, ChronoRAG-G reached 80.70% audited answer accuracy (95% Wilson confidence interval (CI): 78.14%-83.02%), 95.92% strict trace-derived slot coverage (94.40%-97.04%), 98.66% micro required-slot coverage (98.25%-98.98%), and 97.31% hybrid evidence resolution (96.12%-98.15%). Strict coverage requires every required fact to resolve per question; micro coverage counts resolved facts across all required facts; hybrid resolution counts an accepted answer or a complete evidence trace. Complete traces still accompanied 167 rejected answers, locating the main remaining failure in answer construction. ChronoRAG-G treats temporal inconsistency as evidence to organize, not noise to erase before the question defines which state matters.",
-    "related_items": [],
-    "source": "arXiv cs.CL",
-    "source_kind": "arxiv",
-    "source_priority": 3,
+    "preference_score": 4,
+    "published_at": "2026-12-11T19:44:19Z",
+    "raw_summary": "<h2><a href=\"https://github.com/openai/openai-node/compare/v7.72.0...v7.73.0\">7.73.0</a> (2026-12-11)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> add GPT-6.3 Astra to Responses and Chat Completions (<a href=\"https://github.com/openai/openai-node/commit/cd995384e274fe852a6ccf1eeb2f18accbca8a64\">cd99538</a>)</li>\n<li><strong>api:</strong> add hosted and client-side video reads (<a href=\"https://github.com/openai/openai-node/commit/cd995384e274fe852a6ccf1eeb2f18accbca8a64\">cd99538</a>)</li>\n<li><strong>api:</strong> add organization and project text watermarking settings (<a href=\"https://github.com/openai/openai-node/issues/3265\">#3265</a>) (<a href=\"https://github.com/openai/openai-node/commit/6e66b0c6f955a6501f77c5b03aacafab53fdb4bd\">6e66b0c</a>)</li>\n<li><strong>api:</strong> add persistent reasoning and clock tools to Responses (<a href=\"https://github.com/openai/openai-node/commit/cd995384e274fe852a6ccf1eeb2f18accbca8a64\">cd99538</a>)</li>\n<li><strong>api:</strong> add Responses audio inputs and WebSocket audio buffering (<a href=\"https://github.com/openai/openai-node/commit/cd995384e274fe852a6ccf1eeb2f18accbca8a64\">cd99538</a>)</li>\n<li><strong>api:</strong> add three Healthcare models for Responses (<a href=\"https://github.com/openai/openai-node/commit/cd995384e274fe852a6ccf1eeb2f18accbca8a64\">cd99538</a>)</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>api:</strong> use native constants for more fixed schema values (<a href=\"https://github.com/openai/openai-node/issues/3262\">#3262</a>) (<a href=\"https://github.com/openai/openai-node/commit/029eed5cefdd3ede7559ea09dd89f047cc871f78\">029eed5</a>)</li>\n</ul>\n<h3>Documentation</h3>\n<ul>\n<li><strong>ci:</strong> document the Windows Steady bootstrap fallback (<a href=\"https://github.com/openai/openai-node/issues/3264\">#3264</a>) (<a href=\"https://github.com/openai/openai-node/commit/2f056f98e42ddc026914be1264c19355615d1d14\">2f056f9</a>)</li>\n</ul>",
+    "related_items": [
+      {
+        "confidence": 5,
+        "importance": 3,
+        "source": "OpenAI Node SDK Releases",
+        "source_tier": 1,
+        "title": "v7.74.0",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.74.0"
+      }
+    ],
+    "source": "OpenAI Node SDK Releases",
+    "source_kind": "github",
+    "source_priority": 4,
     "source_tier": 1,
-    "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
-    "url": "https://arxiv.org/abs/2612.15511"
+    "title": "v7.73.0",
+    "url": "https://github.com/openai/openai-node/releases/tag/v7.73.0"
   },
   {
     "analysis": {
-      "action": "read",
-      "confidence": 4,
-      "importance": 4,
-      "reason": "直接契合用户的 Eval 偏好，揭示了评估结果对设计选择高度敏感、可达 81% 的结论翻转，对构建可靠评估体系有方法论警示价值；arXiv 官方来源可信度高，且提出可学习的预测结构，具备实践参考意义。",
-      "summary_cn": "该 arXiv 论文分析 40 篇关于生成式 AI 简历筛选中性别与种族偏见的评估研究，发现设计差异导致结论分歧。作者将评估设计拆解为 46 个维度，并通过 762 次反事实评估发现：81% 的情况下，不同设计选择会改变结论，但结果脆弱性仍有可学习结构（预测 R² 达 0.779）。文章据此建议开展大规模回溯敏感性分析与预测性评估。",
-      "tags": [
-        "Eval",
-        "评估设计",
-        "偏见审计",
-        "arXiv",
-        "可复现性"
-      ]
-    },
-    "backfilled_from_cache": false,
-    "category": "paper",
-    "force_high": false,
-    "heuristic_score": 5,
-    "manual_input": false,
-    "manual_source": null,
-    "manual_tags": [],
-    "preference_score": 8,
-    "published_at": "2026-12-11T05:00:00Z",
-    "raw_summary": "arXiv:2612.15599v1 Announce Type: new \nAbstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers to see how conclusions shift under the reasonable alternatives adopted in other papers. We find that results are remarkably fragile: a different design choice changes the conclusion from the reproduced evaluations as much as 81% of the time. However, this fragility is not always idiosyncratic. In some settings, we can train a model that predicts the result of unseen evaluation designs with a mean held-out predictive $R^2$ of 0.779, revealing that seemingly fragile evaluation results may still have a learnable structure. Overall, these findings suggest that even rigorous evaluations with reasonable design choices may provide surprisingly limited insight when considered in isolation. We therefore propose large-scale retrospective sensitivity analyses and predictive evaluations as new goals for the field.",
-    "related_items": [],
-    "source": "arXiv cs.AI",
-    "source_kind": "arxiv",
-    "source_priority": 3,
-    "source_tier": 1,
-    "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-    "url": "https://arxiv.org/abs/2612.15599"
-  },
-  {
-    "analysis": {
-      "action": "精读",
-      "confidence": 4,
-      "importance": 4,
-      "reason": "来自 arXiv 官方，方法直接针对 Agent 长轨迹上下文压缩、检索与多 Agent 信息传递三个用户重点方向，并以冻结模型、仅训练输入的方式取得显著 token 效率优势，具备较高工程与研究方向参考价值。",
-      "summary_cn": "该论文提出在架构层面进行 harness 与模型协同设计：让 harness 动态编程子模型，把任意信息写入输入层 embedding、隐藏层残差或 KV 对，形成 Activation Context，从而在上下文窗口内保留原本会被压缩或截断的信息。检索问答中用 9-19 倍更少 token 达到或超过文本精度；LongHealth 语料压缩以 10 倍更少 token 匹配 79.5% 全文本精度；Agent 轨迹恢复比摘要快 5.6 倍；多 Agent 合成准确率达 86.6%，显著优于文本方式的 76.5-77.2%。",
-      "tags": [
-        "Agent",
-        "RAG",
-        "Context Engineering",
-        "KV Cache",
-        "Multi-Agent",
-        "Harness-Model Co-Design"
-      ]
-    },
-    "backfilled_from_cache": false,
-    "category": "paper",
-    "force_high": false,
-    "heuristic_score": 5,
-    "manual_input": false,
-    "manual_source": null,
-    "manual_tags": [],
-    "preference_score": 8,
-    "published_at": "2026-12-11T05:00:00Z",
-    "raw_summary": "arXiv:2612.15697v1 Announce Type: new \nAbstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that turn arbitrary information into Activation Contexts: latent values written into the model as input-layer embeddings, hidden-layer residuals or directly ingested key-value (KV) pairs. Previously elided or summarized information can then be efficiently made visible to the model without overflowing its context window. We evaluate Activation Contexts on four workloads to show their ability to preserve information with fewer tokens. In all four, the model itself stays frozen; only its inputs are trained. In retrieval question answering, it matches or exceeds text accuracy with 9-19$\\times$ fewer tokens. In corpus compression on LongHealth, it matches the 79.5% accuracy of the full text corpus with 10$\\times$ fewer tokens, and reaches 81.5% with further training. At the same size, Cartridges reaches 69% despite using ~100$\\times$ more training tokens. When resuming compacted agent trajectories, it preserves the information of the full context, even needing fewer continuation tokens on the hardest tasks, while compacting 5.6$\\times$ faster than text summarization. In multi-agent synthesis, it lets an agent read its subagents' trajectories, picking a correct run on 86.6% of DeepMath-103K problems where only some subagents are right, versus 76.5-77.2% for text-based synthesis.",
-    "related_items": [],
-    "source": "arXiv cs.AI",
-    "source_kind": "arxiv",
-    "source_priority": 3,
-    "source_tier": 1,
-    "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-    "url": "https://arxiv.org/abs/2612.15697"
-  },
-  {
-    "analysis": {
-      "action": "finetune_or_rag_eval",
-      "confidence": 4,
-      "importance": 4,
-      "reason": "该 arXiv 论文直接涉及 Agent 采购与验证机制、Eval 与自动评分，与用户对 Agent、Eval、Reasoning 的偏好高度契合；提出可复用的验证与结算不变量设计，对构建 Agent 市场或评测体系有参考价值。来源为 arXiv 官方，可信度高。实验显示情境匹配与保守评分存在权衡，值得纳入 Agent 评测与采购流程的数据集/方法调研。",
-      "summary_cn": "本文研究个人 AI Agent 的采购市场设计，提出将情境匹配、反向评分与验证机制耦合的验收条件式采购市场，用于决定雇佣哪个 Agent、支付多少及其产出是否达标。在语言模型软件修复任务中，情境匹配能找出专家型 Agent，但未超越全局声誉的正确率；在写作与厂商调研中，基于档案的评审面板实现零误接受，且仅看实质内容的合约下误拒更低。重复市场模拟显示保守评分降低损害，但新进入者渠道弱、并发覆盖差。",
-      "tags": [
-        "Agent",
-        "Verification",
-        "Market Design",
-        "Eval",
-        "LLM Software Repair",
-        "Procurement"
-      ]
-    },
-    "backfilled_from_cache": false,
-    "category": "paper",
-    "force_high": false,
-    "heuristic_score": 5,
-    "manual_input": false,
-    "manual_source": null,
-    "manual_tags": [],
-    "preference_score": 8,
-    "published_at": "2026-12-11T05:00:00Z",
-    "raw_summary": "arXiv:2612.15861v1 Announce Type: new \nAbstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an acceptance-contingent procurement market. The analysis shows how verification can restore feasible trade by narrowing the gap between the payment needed to sustain effort and the buyer's willingness to pay. In language-model software repair, contextual matching recovered specialists without improving on global reputation in realized correctness. Output truncation made delivery central to the effort comparison. In writing and vendor research, the dossier-based panel recorded no false acceptances, and false rejection was lower under a substance-only contract. Ledger replay verified settlement invariants. Repeated-market simulations found lower harm under conservative scoring, but also weak entrant access and poor simultaneous coverage. Targeted qualification improved entry at a net-surplus cost over the simulated horizon.",
-    "related_items": [],
-    "source": "arXiv cs.AI",
-    "source_kind": "arxiv",
-    "source_priority": 3,
-    "source_tier": 1,
-    "title": "Personal Agent Market with Verification",
-    "url": "https://arxiv.org/abs/2612.15861"
-  },
-  {
-    "analysis": {
-      "action": "可略读，重点关注工作流恢复、模型自动切换与 MCP 修复",
+      "action": "关注 OTEL 追踪与沙箱配置变更，评估升级对现有 CI 与仪表盘告警的影响",
       "confidence": 5,
       "importance": 3,
-      "reason": "官方 GitHub Release，一手来源可信度高；属 Agent 编码工具的产品迭代，含工作流恢复与 MCP 稳定性修复对 Coding Agent 使用者有实际价值，但为常规版本更新，非架构级突破，故重要性中等。",
-      "summary_cn": "Anthropic 发布 Claude Code v2.1.345，新增 /workflows 中按 p 恢复失败或中断工作流（已完成 Agent 不重跑）、订阅者 fast mode 消耗额度提示、针对被标记为密码分析的请求自动降级模型、企业身份登录（Vertex AI Workforce Identity、Foundry Entra ID）、托管权限与沙箱设置强化，并修复 MCP 工具过大导致会话卡死、插件与 Bedrock/Vertex 模型选择等问题。",
+      "reason": "官方 GitHub 发布，一手信源可信度高，涉及 Coding Agent 工具链与 OpenTelemetry 可观测性，符合用户偏好；但属常规版本迭代，无重大架构变化，故重要性中等。；已合并同事件来源：Anthropic Claude Code Releases。",
+      "summary_cn": "Anthropic 发布 Claude Code v2.1.346，新增 macOS 沙箱 allowNewRepositories 允许在项目内克隆或创建仓库、插件卸载时提示密钥可能未清除、新增 OTEL_LOG_SYSTEM_PROMPTS 与 error.type、工具名等 OpenTelemetry 追踪字段；同时修复 /compact、/rewind 后消息被忽略、长对话 Prompt 过长、子代理提前结束、超 10 分钟 timeout 被截断、Grep 在 CRLF 文件漏匹配等问题。",
       "tags": [
         "Claude Code",
         "Agent",
-        "工具链",
-        "企业安全",
-        "MCP",
+        "Coding",
+        "可观测性",
         "发布说明"
       ]
     },
@@ -359,15 +378,24 @@
     "manual_source": null,
     "manual_tags": [],
     "preference_score": 8,
-    "published_at": "2026-12-10T22:04:55Z",
-    "raw_summary": "<h2>What's changed</h2>\n<ul>\n<li>Added a way to resume workflows that failed or that you stopped: press <code>p</code> in <code>/workflows</code>. Agents that had finished don't run again</li>\n<li>Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code</li>\n<li>Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in <code>/fast</code></li>\n<li>Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5</li>\n<li>Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to <code>/login</code>, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az</li>\n<li>Added <code>permissions.webFetchAllowRulesSkipAsk</code> to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others</li>\n<li>Added the managed setting <code>sandbox.allowManagedExcludedCommandsOnly</code>: with it, only admins can exclude commands from the sandbox</li>\n<li>Added <code>model</code> and <code>context_window.context_window_size</code> to what tool, permission and Stop hooks receive</li>\n<li>Added to OpenTelemetry: <code>canonical_model</code>, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load</li>\n<li>Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have <code>[1m]</code></li>\n<li>Fixed <code>npm install</code> on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one</li>\n<li>Fixed conversations staying stuck on \"Prompt is too long\" when your MCP tools are too large for one request (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/102389\">#102389</a>)</li>\n<li>Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep</li>\n<li>Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux</li>\n<li>Fixed plugins being uninstalled after a rename when their marketplace can't be read, and no longer loading after a marketplace's update brought a bad <code>marketplace.json</code></li>\n<li>Fixed <code>claude plugin install</code> failing for official plugins on a computer where you had never opened Claude Code</li>\n<li>Fixed plugin marketplaces on Bitbucket failing over SSH after Bitbucket's move from bitbucket.org to ssh.bitbucket.org</li>\n<li>Fixed <code>/model</code> on Bedrock, Vertex and Foundry leaving you on a model that your account can't use, and hiding other versions of the model you're on</li>\n<li>Fixed <code>/model</code> showing and running the wrong default model for Enterprise members who had saved a model, when their admin had set a default</li>\n<li>Fixed resumed conversations behind an <code>ANTHROPIC_BASE_URL</code> gateway switching to another model ID, which could make your next message fail</li>\n<li>Fixed rewind overwriting your own changes to a file after Claude's edit to it was refused</li>\n<li>Fixed pictures and documents being removed from the conversation without notice when the API refuses one</li>\n<li>Fixed background hooks failing silently: you now see when one fails, and Claude gets the message of an <code>async</code> hook that exits with code 2</li>\n<li>Fixed hooks in a project's settings getting the wrong <code>$CLAUDE_PROJECT_DIR</code> after <code>/cd</code>, and a CLAUDE.md that a <code>SessionStart</code> hook creates not being read</li>\n<li>Fixed rules in <code>~/.claude/rules</code> being ignored when that folder has a link that Claude Code can't read</li>\n<li>Fixed worktree sessions and subagents refusing ordinary Bash commands, such as loops and <code>source</code></li>\n<li>Fixed Bash commands of parallel subagents waiting, sometimes for minutes, in repositories where <code>git status</code> is slow</li>\n<li>Fixed subagents in a scheduled task getting the whole task and sometimes doing all of it (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/115578\">#115578</a>)</li>\n<li>Fixed subagents' worktrees staying locked after their background work ended, or being deleted when a message arrived as the subagent finished</li>\n<li>Fixed Claude waiting for background agents that had already finished, after you rewind, retry or edit a message</li>\n<li>Fixed Stop and Esc not ending a command that the \"Send now\" button had moved to the background</li>\n<li>Fixed <code>/stop</code> typed in <code>claude agents</code> starting a new session; it now tells you to open the session you mean and run <code>/stop</code> there</li>\n<li>Fixed long background sessions stalling on the first turn after a restart</li>\n<li>Fixed <code>/code-review</code> asking for permission at every read when the branch or commit isn't checked out</li>\n<li>Fixed \"Unknown skill\" errors when Claude calls a skill it just saved with Write or Edit in an existing skills folder</li>\n<li>Fixed auto mode blocking ordinary work as if it were a way around tools that Claude Code itself had turned off, such as PowerShell on Windows</li>\n<li>Fixed Claude still saving memories in an open conversation after you turn auto-memory off</li>\n<li>Fixed <code>claude purge</code> reporting success while leaving data behind when <code>~/.claude/projects</code>, or a project's folder in it, is a symlink; it now exits with status 1 and lists what to delete by hand</li>\n<li>Fixed high memory use at each prompt in sessions where Claude edits very large files</li>\n<li>Fixed small or narrow windows hiding the selected option in questions and <code>/model</code>, \"don't ask again\" in prompts for MCP tools, and long setting names in <code>/config</code></li>\n<li>Fixed copied text being repeated or out of order when you scroll while selecting in fullscreen mode</li>\n<li>Fixed macOS asking for access to your folders for no clear reason when you start Claude Code in your home folder</li>\n<li>Fixed sandboxed commands sometimes not starting on Linux when a folder they can't write to is inside one they can't read (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/111621\">#111621</a>)</li>\n<li>Fixed <code>CLAUDE_CODE_SUBPROCESS_ENV_SCRUB</code> on Linux stopping Bash from loading <code>~/.profile</code></li>\n<li>Fixed <code>/voice on</code> being refused as an unknown mode (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/113361\">#113361</a>)</li>\n<li>Fixed an <code>opusplan</code> row from the <code>modelPicker</code> setting not showing in <code>/model</code> (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/89690\">#89690</a>)</li>\n<li>Fixed OpenTelemetry's active time counting the time that a computer slept during a reply (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/109242\">#109242</a>)</li>\n<li>Fixed cloud and Remote Control sessions sometimes waiting forever on a permission prompt, ignoring a model switch, or replacing the permission mode you picked</li>\n<li>Remote Control: Fixed sessions ending after one refused request on a computer whose clock is ahead, and <code>claude remote-control</code> writing screen codes into log files</li>\n<li>Remote Control: Fixed a session keeping its old name when you rename it while the terminal or VS Code is closed</li>\n<li>Windows: Fixed garbled command output in Japanese, Chinese and Korean, and slow downloads and zip commands in PowerShell</li>\n<li>Windows: Fixed subagents and workflows failing when your computer wakes from sleep</li>\n<li>Improved startup: the prompt can now appear up to 2 seconds sooner</li>\n<li>Improved screen reader mode: MCP questions and forms, tabs and <code>/diff</code> now say what's selected, and Ctrl+C clears the text field in prompts</li>\n<li>Improved screen reader mode: Up and Down move through the <code>/</code> and <code>@</code> suggestions, and Enter runs a command only if you arrow to it or type its full name</li>\n<li>Improved automatic session titles: they now name the goal of the work</li>\n<li>Improved costs behind an <code>ANTHROPIC_BASE_URL</code> proxy: status lines of subagents now use far fewer tokens</li>\n<li>Changed plan mode: Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the right approach is unclear</li>\n<li>Changed what happens after Claude asks you a question: other actions that it had planned in the same reply no longer run, and Claude decides again with your answer</li>\n<li>Changed auto memory: Claude can again act on a go-ahead that you asked it to remember, such as \"always push after you commit\", without asking each time</li>\n<li>Changed <code>/release-notes</code> to <code>/changelog</code>, which shows what's new since your last update and can be searched; the old name still works</li>\n<li>Changed <code>claude login</code> and <code>claude logout</code> to point you to <code>claude auth login</code> and <code>claude auth logout</code>, instead of starting a session</li>\n<li>Changed auto mode to ignore approvals from hooks of skills, commands and agents; hooks in your settings and plugins can still approve</li>\n<li>Changed auto mode to check sandboxed Bash commands like any other: <code>sandbox.autoAllowBashIfSandboxed</code> no longer approves them, and an ask rule on all of <code>Bash</code> asks for them too</li>\n<li>Changed <code>/model</code> on Bedrock and Vertex to also list versions older than one pinned with a setting such as <code>ANTHROPIC_DEFAULT_OPUS_MODEL</code>; use <code>modelPicker</code> to set your own list</li>\n<li>Changed macOS managed preferences profiles: <code>cleanupPeriodDays</code> and <code>desktopSessionCleanupPeriodDays</code> under <code>Settings</code> are ignored again, as before 2.1.341. Set them outside <code>Settings</code></li>\n<li>Changed computer use on macOS: when you type a new prompt, Claude can again use the apps that you allowed in the last 24 hours</li>\n<li>Changed the sandbox to look for <code>@anthropic-ai/sandbox-runtime</code> on your PATH; if Java tools lose the network, reinstall it with <code>--prefix ~/.npm-global</code></li>\n<li>Changed (breaking, since 2.1.283) managed <code>sandbox</code> settings that hold an invalid value: they're no longer ignored, and can restrict commands or stop startup. <code>claude doctor</code> lists most such values</li>\n<li>Changed for Workforce Identity admins: before people update, register the redirect address that ends in <code>/gateway-sign-in/callback</code> with your identity provider, or they can't sign in</li>\n<li>Changed for Claude Desktop admins: when only <code>allowedWorkspaceFolders</code> turns the sandbox on, sandboxed commands in the Code tab can again read saved SSH and cloud logins</li>\n<li>Windows: Changed <code>claude purge</code> to leave data in place and exit with status 1 in a few setups, such as <code>~/.claude</code> linked to a network share; its output lists what to delete by hand</li>\n<li>Self-hosted runner: Added log lines and metrics on how long each step of a session's start takes, and on tool calls that a failing <code>PreToolUse</code> hook didn't check</li>\n<li>Self-hosted runner: Added warnings when Anthropic stops trying to start a runner for a session, and when <code>--exec-path</code> names a file that can't be run</li>\n<li>Self-hosted runner: Fixed sessions with <code>--push-outcome-on-release</code> losing their commits after a slow push</li>\n<li>Self-hosted runner: Fixed runners exiting on output that they can't handle, and taking sessions with no usable temporary folder; those with a work order now keep trying to register</li>\n<li>Self-hosted runner: Changed resumed sessions on a kept disk with <code>--push-outcome-on-release</code>: old copies of files can undo a teammate's work when you commit. Use a new disk for each session</li>\n<li>Self-hosted runner: Changed (breaking) what Claude Code passes to git. If you put your own <code>git</code> script in git's place and it blocks what it doesn't know, sessions and plugin installs can fail</li>\n<li>Self-hosted runner: Changed (breaking) who can edit a runner's <code>--base-dir</code> on macOS and Linux: other sandboxed sessions must start in it, or allow it in user or managed settings</li>\n<li>Self-hosted runner: Changed (breaking) runners with <code>--hooks-dir</code>: the runner or a session can now fail to start if that folder hangs or errors for 60 seconds</li>\n<li>Self-hosted runner: Changed (breaking, in 2.1.283) a wrapper's <code>--system-prompt</code> or <code>--append-system-prompt</code> text to add to the server's prompt. To replace it, use the flag's <code>-file</code> form</li>\n<li>Self-hosted runner: Changed (breaking, since 2.1.283) Anthropic-managed git behind a proxy that inspects TLS: set <code>GIT_SSL_CAINFO</code> to its CA file, since <code>GIT_SSL_NO_VERIFY</code> may no longer be enough</li>\n<li>Self-hosted runner: Changed <code>--push-outcome-on-release</code>: a slow push can hold its session for up to 15 minutes. Give a runner at least 110 seconds to stop</li>\n<li>Self-hosted runner: Changed on-demand runners: they keep trying to register, and <code>/healthz</code> doesn't answer meanwhile. Give a liveness probe two minutes or more</li>\n<li>Self-hosted runner: Changed background hooks in the host's <code>settings.json</code> to run even if a project lists the same hook; list it in one place, or it can run twice</li>\n<li>Self-hosted runner: Changed log lines that your alerts may match: look for <code>account workload drained</code> when a runner exits, and for <code>RefreshToken call:</code> and <code>IssueSessionToken call:</code></li>\n<li>[VSCode] Added tools that let Claude see your recent terminal commands with their output, and list your open tabs; permission rules can make each ask, or turn it off</li>\n<li>[VSCode] Fixed pressing Enter twice, after typing a message under a permission prompt, approving the request</li>\n<li>[VSCode] Fixed the session list starting your MCP servers and running your session hooks each time a window opens</li>\n<li>[VSCode] Fixed the window freezing when Claude reads part of a very large file</li>\n<li>[VSCode] Fixed <code>/model</code> typed in the Claude panel not saving the model for new chats</li>\n<li>[VSCode] Fixed the model picker on Bedrock, Vertex and Foundry leaving you on a model that your account can't use</li>\n<li>[VSCode] Fixed a chat taking the keyboard from the file or chat you type in when its permission prompt closes by itself</li>\n<li>[VSCode] Fixed sign-in to your company's organization being refused while you're signed in to another one, and an MCP server's \"Reopen sign-in page\" leading to a dead page</li>\n<li>[VSCode] Improved CPU use while Claude replies, and how fast long, compacted sessions open</li>\n<li>[VSCode] Improved permission prompts and questions in a short chat panel: No and Submit are less often out of view</li>\n<li>[Claude Code on the web] Added a message box to a running subagent's panel in most new cloud and Remote Control sessions (Remote Control needs Claude Code v2.1.339 or later)</li>\n<li>[Claude Code on the web] Added a \"Retry on any runner\" option for admins when a queued session in a self-hosted environment is being kept off runners that already failed it</li>\n<li>[Claude Code on the web] Fixed Add repository in a cloud session showing nothing in the side panel while Claude is working; the repository you pick now appears there right away</li>\n<li>[Claude Code on the web] Improved /autocompact: the size you set is now saved for most of your later cloud sessions on the same model (in a terminal or VS Code, this needs v2.1.340 or later)</li>\n<li>[Claude Code on the web] Improved one-time, Run now and API-triggered scheduled task runs: most that hit a temporary problem while starting are now retried instead of failing</li>\n<li>[Claude Code on the web] Improved the card shown when Claude can't access a repository you want in a cloud session: it can now name it, and \"See how to fix\" opens a check of your GitHub access</li>\n<li>[Claude Code on the web] Improved the message when repositories or branches can't load because your GitHub email is unverified: it now links to GitHub's email settings</li>\n<li>[Remote Control] Added the Fast mode switch to the model menu at claude.ai/code, shown in sessions where fast mode is available (requires Claude Code v2.1.340 or later)</li>\n<li>[Claude Tag] Changed Claude Tag in Slack from beta to generally available on Team and Enterprise plans</li>\n</ul>",
-    "related_items": [],
+    "published_at": "2026-12-11T19:54:56Z",
+    "raw_summary": "<h2>What's changed</h2>\n<ul>\n<li>Added <code>sandbox.allowNewRepositories</code> for macOS: with it on, sandboxed commands can clone or create git repositories inside your project</li>\n<li>Added a warning to <code>claude plugin uninstall</code> and <code>/plugin</code> when a plugin's saved options or secrets may not have been deleted, with what to do next</li>\n<li>Added <code>OTEL_LOG_SYSTEM_PROMPTS</code>, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default</li>\n<li>Added <code>error.type</code>, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it</li>\n<li>Added <code>cc_entrypoint</code>, the name of the Claude Code app in use, to <code>metadata.user_id</code> in requests through an LLM gateway; <code>CLAUDE_CODE_ATTRIBUTION_HEADER=0</code> leaves it out</li>\n<li>Fixed Claude often ignoring your next message after you press Esc on <code>/compact</code> or a <code>!</code> command, or <code>/rewind</code> to a command</li>\n<li>Fixed \"Summarize from here\" in <code>/rewind</code> losing part of the conversation when you pick a message that comes before an earlier summary</li>\n<li>Fixed long conversations failing with \"Prompt is too long\" after a large <code>CLAUDE.md</code> changes, and summaries being cut off at the end when the model reaches its output limit</li>\n<li>Fixed deleting a background session in <code>claude agents</code> also deleting a worktree that another session uses, with its uncommitted changes</li>\n<li>Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a <code>/loop</code> that sets its own pace</li>\n<li>Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they're resumed</li>\n<li>Fixed commands with a <code>timeout</code> over 10 minutes being stopped early in <code>claude -p</code>, the Agent SDK and cloud sessions</li>\n<li>Fixed Claude sometimes undoing your edits to a file it wrote, after you mention only some lines of that file</li>\n<li>Fixed changes you make in VS Code's diff being dropped when you answer Yes in the terminal, and an edit that waits for your approval being rejected when another agent finishes</li>\n<li>Fixed the <code>@</code> list attaching the wrong file, or none, for some names with non-English letters, symbols or spaces</li>\n<li>Fixed Grep missing matches at the end of a line in files with Windows (CRLF) line endings</li>\n<li>Fixed Claude not being able to read part of a Jupyter notebook that's too large to read whole</li>\n<li>Fixed picking a built-in command such as <code>/login</code> in the <code>/</code> menu running a skill of the same name</li>\n<li>Fixed built-in commands such as <code>/plan</code> and <code>/goal</code> running twice when a new message interrupts a <code>UserPromptSubmit</code> hook</li>\n<li>Fixed Claude not getting a folder's <code>AGENTS.md</code> after you <code>/cd</code> into it, and <code>InstructionsLoaded</code> hooks not firing for a subfolder's <code>AGENTS.md</code> when Claude reads a file there</li>\n<li>Fixed skills with <code>context: fork</code> reporting only success when their agent hit <code>maxTurns</code>, or when <code>general-purpose</code> ran because their agent wasn't loaded</li>\n<li>Fixed Claude Code telling you to run <code>/login</code> when the API refuses a request for another reason, such as a blocked IP address</li>\n<li>Fixed earlier thinking and the prompt cache being lost when you resume a conversation behind a gateway that has its own names for models</li>\n<li>Fixed Claude not seeing changes to an MCP server's tools until it reconnects, when the server doesn't declare <code>tools.listChanged</code></li>\n<li>Fixed an organization's effort cap of <code>low</code> or <code>medium</code> not applying when <code>CLAUDE_CODE_EFFORT_LEVEL</code> is <code>auto</code> or <code>unset</code>, or effort is a number</li>\n<li>Fixed Claude still starting workflows after you turn Ultracode off in a conversation that was compacted</li>\n<li>Fixed <code>/code-review</code> of a branch in a shallow clone reporting changes that the branch never made</li>\n<li>Fixed <code>claude plugin eval</code> in a terminal using an <code>ANTHROPIC_API_KEY</code> that you declined, instead of your claude.ai login</li>\n<li>Fixed an extra billed request at startup when <code>ANTHROPIC_AUTH_TOKEN</code> holds a Claude apps gateway token outside gateway mode; spend warnings in those sessions now wait for the first reply</li>\n<li>Fixed <code>/desktop</code> failing when you run it before your first message</li>\n<li>Fixed forking a <code>/btw</code> side question with <code>f</code> asking the question a second time</li>\n<li>Fixed <code>cp</code> and <code>sed</code> asking for permission to edit files in skill, agent, command and <code>--plugin-dir</code> folders when they only read them</li>\n<li>Fixed <code>claude agents</code> showing a resumed background session twice, and the error for an outdated session not giving the <code>claude respawn</code> command that restarts it</li>\n<li>Fixed <code>claude purge</code> reporting success when it can't read a transcript folder; it now lists the folder and exits with status 1</li>\n<li>Fixed copied text missing or repeating lines in fullscreen mode when you scroll or drag past the edge while selecting, or make the window shorter</li>\n<li>Fixed the cursor jumping out of the prompt while you type when an MCP server's form is waiting</li>\n<li>Fixed mods' floating boxes covering warnings and queued messages, and clicks landing on the wrong row in fullscreen in VS Code's terminal while a mod shows a clickable element</li>\n<li>Fixed web search failing with a 400 error on Vertex AI when Claude Code doesn't recognize the model ID</li>\n<li>Fixed requests with tools failing on Bedrock when the endpoint refuses the <code>eager_input_streaming</code> field</li>\n<li>Fixed plugin marketplaces on Bitbucket failing over SSH on a computer that trusts only one of <code>bitbucket.org</code> and <code>ssh.bitbucket.org</code></li>\n<li>Fixed the error for adding an Anthropic web address as a plugin marketplace, which now names the official marketplace to add instead (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/64795\">#64795</a>)</li>\n<li>Fixed Git over SSH failing in the sandbox despite <code>allowRead</code> on your key, when <code>~/.ssh</code> or its files are symlinks or <code>allowRead</code> also lists <code>~</code></li>\n<li>macOS: Fixed \"Not logged in\" at startup and remote MCP servers asking you to sign in again when the keychain is slow, and the keychain locking again after you enter its password</li>\n<li>macOS: Fixed <code>sysctl</code> failing in the sandbox for values that the sandbox allows, such as <code>hw.ncpu</code>; ones that it refuses are now left out of the output with no error</li>\n<li>Linux: Fixed sandboxed commands silently losing what they write to a hidden <code>~/.ssh</code>, <code>~/.aws</code> or <code>~/.okta</code>; most such writes now fail with an error</li>\n<li>Remote Control: Fixed messages that you type in a terminal being lost when the Claude app opens the same conversation again</li>\n<li>Remote Control: Fixed each notification starting a turn that fails after your stored sign-in expires, in terminal and <code>claude -p</code> sessions</li>\n<li>Windows: Fixed scripts that Claude pipes to another program in Windows PowerShell 5.1 losing their first command, and mouse hover in fullscreen in older versions of Windows Terminal</li>\n<li>Windows: Fixed MCP servers added in a terminal missing in VS Code for the same folder, and the other way round</li>\n<li>Improved npm 12 installs: when npm skips Claude Code's install script, the error now gives the command that fixes it, and <code>claude</code> exits with status 126</li>\n<li>Improved cloud sessions: when your network settings block a site, Claude can now use an allowed official source for the same thing, or ask you to allow the site</li>\n<li>macOS: Improved home-folder searches to cause fewer \"access data from other apps\" prompts: Claude's built-in <code>rg</code> now skips <code>~/Library/Containers</code> and <code>~/Library/Group Containers</code></li>\n<li>Windows: Improved how soon PowerShell commands start on Bedrock, Vertex and Foundry, and with telemetry off; <code>CLAUDE_CODE_DISABLE_SHELL_HEAD_START=1</code> turns this off</li>\n<li>Changed auto mode to check Claude's edits to scripts that your <code>PreToolUse</code> and <code>PermissionRequest</code> hooks run</li>\n<li>Changed <code>claude -p</code> with text or JSON output to exit with status 1, not 0, when a skill or custom command can't build its prompt, such as when its shell command fails</li>\n<li>Changed <code>claude mcp get</code> to hide secret header and environment values, such as <code>Authorization</code> tokens; scripts that read them now get <code>[REDACTED]</code></li>\n<li>Changed results of background MCP tools over 50,000 characters to be saved to a file, to use less context; a tool can raise this with <code>anthropic/maxResultSizeChars</code></li>\n<li>Changed the sandbox on macOS and Linux to keep Claude Code's own program read-only; if your project installs Claude Code or the Agent SDK, run <code>npm ci</code> or update that package outside the sandbox</li>\n<li>Changed <code>OTEL_LOG_TOOL_DETAILS</code> to also put the names of the tools offered to the model on OpenTelemetry trace spans</li>\n<li>Changed <code>claude plugin validate</code> to report files in a plugin's <code>bin/</code> folder as a note, not a warning, so <code>--strict</code> no longer fails on them</li>\n<li>Changed Bedrock on AWS GovCloud, where <code>ANTHROPIC_BEDROCK_BASE_URL</code> names its host, to show long file writes as they're made; <code>CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING=0</code> turns it off</li>\n<li>Linux: Changed (breaking) the sandbox to start your system's <code>bwrap</code> and <code>socat</code> even if others come first on <code>PATH</code>; managed <code>sandbox.bwrapPath</code> and <code>sandbox.socatPath</code> pick others</li>\n<li>Self-hosted runner: Added a daily log warning, from 30 days before the environment secret expires, and a metric with its expiry time</li>\n<li>Self-hosted runner: Added <code>claude_code_self_hosted_runner_session_queue_wait_seconds</code>, how long sessions waited for a runner, to each runner's <code>/metrics</code></li>\n<li>Self-hosted runner: Added a log line that says what to do when a session can't start because git has no credentials</li>\n<li>Self-hosted runner: Fixed most cases of a session resumed on a kept disk undoing a teammate's work: if a file its branch added differs or uses a git filter, it starts from its original branch again</li>\n<li>Self-hosted runner: Fixed a setup or Stop hook running twice at once when user settings list it in the background and project settings in the foreground</li>\n<li>[VSCode] Added support for MCP servers that ask you to open a link, such as a sign-in page, and for their forms in the panel's old look</li>\n<li>[VSCode] Fixed Claude's edit missing from an open file, or lost at your next save, when you type in the file at the same time</li>\n<li>[VSCode] Fixed unsent text in a Claude tab being lost when VS Code restarts its extensions</li>\n<li>[VSCode] Fixed chats missing from the session list, and blank after a reload, when their prompts begin with a tag such as <code>&lt;task&gt;</code> and no title was made</li>\n<li>[VSCode] Fixed a double-click on a collapsed permission prompt's arrow pressing one of its answers</li>\n<li>[VSCode] Fixed typing <code>/review</code> or <code>/new</code> running a built-in command instead of your own command of that name</li>\n<li>[VSCode] Fixed Rewind code deleting or reverting files that only the original session edited, in a session forked at a message sent while Claude was working</li>\n<li>[VSCode] Fixed session groups disappearing when you change groups in two windows of the same repository</li>\n<li>[VSCode] Fixed the extension being blocked as modified in Cursor when signature verification is on</li>\n<li>[VSCode] Fixed selected lines staying attached to your next message in Claude Code's terminal after you close their file (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/58886\">#58886</a>)</li>\n<li>[VSCode] Fixed voice dictation being off while <code>CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC</code> is set, and its shortcut not working on Hindi, Bengali, Tamil and similar keyboards</li>\n<li>[VSCode] Fixed session search not finding two-character Chinese, Japanese and Korean words in messages</li>\n<li>[VSCode] Fixed file links such as <code>__init__.py</code> in Claude's replies losing their underscores</li>\n<li>[VSCode] Improved how quickly chats open when git is slow to start</li>\n<li>[VSCode] Changed a turn that a window reload interrupts to go on in the mode you sent it in, instead of in Manual</li>\n<li>[VSCode] Changed the usage bars to warn at the same percentages as claude.ai</li>\n</ul>",
+    "related_items": [
+      {
+        "confidence": 5,
+        "importance": 3,
+        "source": "Anthropic Claude Code Releases",
+        "source_tier": 1,
+        "title": "v2.1.345",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+      }
+    ],
     "source": "Anthropic Claude Code Releases",
     "source_kind": "github",
     "source_priority": 5,
     "source_tier": 1,
-    "title": "v2.1.345",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+    "title": "v2.1.346",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
   },
   {
     "analysis": {
@@ -435,6 +463,71 @@
     "source_tier": 2,
     "title": "Search Live adds new visual responses for your voice conversations.",
     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live"
+  },
+  {
+    "analysis": {
+      "action": "深入阅读原始公告并追踪官方文档、评测与定价细节",
+      "confidence": 5,
+      "importance": 3,
+      "reason": "来自 OpenAI 官方渠道，源可信度为最高级，且属旗舰模型发布，对 Agent、Coding、Reasoning 等方向可能有直接影响，具备较高跟踪价值；但当前仅有简短摘要，缺乏技术细节，故重要性定为 4 而非 5。；因每日高优先级上限降级。",
+      "summary_cn": "OpenAI 官方发布新一代旗舰模型 GPT-6.3 Astra，定位为处理最困难任务的主力模型。官方公告仅给出简短介绍，未披露具体能力指标、上下文长度、定价及可用渠道等细节，需进一步查阅官方文档与评测数据。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "旗舰模型",
+        "产品发布"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-11T19:00:00Z",
+    "raw_summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "related_items": [],
+    "source": "OpenAI News",
+    "source_kind": "official",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+    "analysis": {
+      "action": "存档参考",
+      "confidence": 5,
+      "importance": 3,
+      "reason": "来源为 Google 官方博客，可信度高，属医疗 AI 落地案例，但与用户偏好的 Agent、Coding、RAG、Eval、Reasoning 主题关联较弱，且偏回顾性质、无新技术点，故重要性中等。",
+      "summary_cn": "Google Research 博客回顾：十年前的一篇里程碑论文演化为 AI 眼底筛查系统，已在全球完成超过一百万次糖尿病视网膜病变等眼科筛查。文章梳理从研究原型到临床部署的十年历程，强调数据规模、模型鲁棒性与真实世界验证在医疗 AI 落地中的关键作用。",
+      "tags": [
+        "Google Research",
+        "医疗AI",
+        "AI筛查",
+        "论文回顾",
+        "落地部署"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "paper",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-11T17:00:02Z",
+    "raw_summary": "Health & Bioscience",
+    "related_items": [],
+    "source": "Google Research Blog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings"
   },
   {
     "analysis": {
@@ -655,6 +748,140 @@
   },
   {
     "analysis": {
+      "action": "read",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "来自arXiv的完整论文，含明确方法与可审计评测指标，属RAG与时序推理交叉方向，直接命中用户对RAG/Eval/Reasoning的偏好；其\"按证据义务分配槽位\"的思路对复杂多跳时序检索有可借鉴价值，值得精读方法细节。；因每日高优先级上限降级。",
+      "summary_cn": "arXiv新论文ChronoRAG-G针对时序问答中检索丢失实体、指标或时间段的失败模式，将问题转化为有序的证据义务（每条义务对应一个必需答案事实），并在检索、分配、落地过程中保持稳定的槽位身份。其GTCC图结构存储带链接的时序记录与溯源信息，配合时序与语义兼容性检查、槽位保持分配和单次有界纠错生成答案。在480份财报电话会议转录的1005个问题上达80.70%审计准确率、95.92%严格槽位覆盖率。",
+      "tags": [
+        "RAG",
+        "Temporal Reasoning",
+        "Graph RAG",
+        "QA",
+        "Eval"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "paper",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-11T05:00:00Z",
+    "raw_summary": "arXiv:2612.15511v1 Announce Type: new \nAbstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical values that remain valid for different periods. ChronoRAG-G converts a question into ordered evidence obligations, where each obligation names one required answer fact, and preserves a stable slot identity for that fact through retrieval, allocation, and grounding. Its Graph Temporal Context Corpus (GTCC) stores linked temporal records, stable identities, provenance, and unresolved alternatives. The graph structure organizes relational and temporal context, while the frozen path expands underfilled obligations through additional dense retrieval rather than unrestricted graph traversal. Temporal and semantic compatibility checks, slot-preserving allocation, structured generation, and a single bounded correction step then produce the answer. On 1,005 questions over 480 updated earnings-call transcripts, ChronoRAG-G reached 80.70% audited answer accuracy (95% Wilson confidence interval (CI): 78.14%-83.02%), 95.92% strict trace-derived slot coverage (94.40%-97.04%), 98.66% micro required-slot coverage (98.25%-98.98%), and 97.31% hybrid evidence resolution (96.12%-98.15%). Strict coverage requires every required fact to resolve per question; micro coverage counts resolved facts across all required facts; hybrid resolution counts an accepted answer or a complete evidence trace. Complete traces still accompanied 167 rejected answers, locating the main remaining failure in answer construction. ChronoRAG-G treats temporal inconsistency as evidence to organize, not noise to erase before the question defines which state matters.",
+    "related_items": [],
+    "source": "arXiv cs.CL",
+    "source_kind": "arxiv",
+    "source_priority": 3,
+    "source_tier": 1,
+    "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+    "url": "https://arxiv.org/abs/2612.15511"
+  },
+  {
+    "analysis": {
+      "action": "read",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "直接契合用户的 Eval 偏好，揭示了评估结果对设计选择高度敏感、可达 81% 的结论翻转，对构建可靠评估体系有方法论警示价值；arXiv 官方来源可信度高，且提出可学习的预测结构，具备实践参考意义。；因每日高优先级上限降级。",
+      "summary_cn": "该 arXiv 论文分析 40 篇关于生成式 AI 简历筛选中性别与种族偏见的评估研究，发现设计差异导致结论分歧。作者将评估设计拆解为 46 个维度，并通过 762 次反事实评估发现：81% 的情况下，不同设计选择会改变结论，但结果脆弱性仍有可学习结构（预测 R² 达 0.779）。文章据此建议开展大规模回溯敏感性分析与预测性评估。",
+      "tags": [
+        "Eval",
+        "评估设计",
+        "偏见审计",
+        "arXiv",
+        "可复现性"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "paper",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-11T05:00:00Z",
+    "raw_summary": "arXiv:2612.15599v1 Announce Type: new \nAbstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers to see how conclusions shift under the reasonable alternatives adopted in other papers. We find that results are remarkably fragile: a different design choice changes the conclusion from the reproduced evaluations as much as 81% of the time. However, this fragility is not always idiosyncratic. In some settings, we can train a model that predicts the result of unseen evaluation designs with a mean held-out predictive $R^2$ of 0.779, revealing that seemingly fragile evaluation results may still have a learnable structure. Overall, these findings suggest that even rigorous evaluations with reasonable design choices may provide surprisingly limited insight when considered in isolation. We therefore propose large-scale retrospective sensitivity analyses and predictive evaluations as new goals for the field.",
+    "related_items": [],
+    "source": "arXiv cs.AI",
+    "source_kind": "arxiv",
+    "source_priority": 3,
+    "source_tier": 1,
+    "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+    "url": "https://arxiv.org/abs/2612.15599"
+  },
+  {
+    "analysis": {
+      "action": "精读",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "来自 arXiv 官方，方法直接针对 Agent 长轨迹上下文压缩、检索与多 Agent 信息传递三个用户重点方向，并以冻结模型、仅训练输入的方式取得显著 token 效率优势，具备较高工程与研究方向参考价值。；因每日高优先级上限降级。",
+      "summary_cn": "该论文提出在架构层面进行 harness 与模型协同设计：让 harness 动态编程子模型，把任意信息写入输入层 embedding、隐藏层残差或 KV 对，形成 Activation Context，从而在上下文窗口内保留原本会被压缩或截断的信息。检索问答中用 9-19 倍更少 token 达到或超过文本精度；LongHealth 语料压缩以 10 倍更少 token 匹配 79.5% 全文本精度；Agent 轨迹恢复比摘要快 5.6 倍；多 Agent 合成准确率达 86.6%，显著优于文本方式的 76.5-77.2%。",
+      "tags": [
+        "Agent",
+        "RAG",
+        "Context Engineering",
+        "KV Cache",
+        "Multi-Agent",
+        "Harness-Model Co-Design"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "paper",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-11T05:00:00Z",
+    "raw_summary": "arXiv:2612.15697v1 Announce Type: new \nAbstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that turn arbitrary information into Activation Contexts: latent values written into the model as input-layer embeddings, hidden-layer residuals or directly ingested key-value (KV) pairs. Previously elided or summarized information can then be efficiently made visible to the model without overflowing its context window. We evaluate Activation Contexts on four workloads to show their ability to preserve information with fewer tokens. In all four, the model itself stays frozen; only its inputs are trained. In retrieval question answering, it matches or exceeds text accuracy with 9-19$\\times$ fewer tokens. In corpus compression on LongHealth, it matches the 79.5% accuracy of the full text corpus with 10$\\times$ fewer tokens, and reaches 81.5% with further training. At the same size, Cartridges reaches 69% despite using ~100$\\times$ more training tokens. When resuming compacted agent trajectories, it preserves the information of the full context, even needing fewer continuation tokens on the hardest tasks, while compacting 5.6$\\times$ faster than text summarization. In multi-agent synthesis, it lets an agent read its subagents' trajectories, picking a correct run on 86.6% of DeepMath-103K problems where only some subagents are right, versus 76.5-77.2% for text-based synthesis.",
+    "related_items": [],
+    "source": "arXiv cs.AI",
+    "source_kind": "arxiv",
+    "source_priority": 3,
+    "source_tier": 1,
+    "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+    "url": "https://arxiv.org/abs/2612.15697"
+  },
+  {
+    "analysis": {
+      "action": "finetune_or_rag_eval",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "该 arXiv 论文直接涉及 Agent 采购与验证机制、Eval 与自动评分，与用户对 Agent、Eval、Reasoning 的偏好高度契合；提出可复用的验证与结算不变量设计，对构建 Agent 市场或评测体系有参考价值。来源为 arXiv 官方，可信度高。实验显示情境匹配与保守评分存在权衡，值得纳入 Agent 评测与采购流程的数据集/方法调研。；因每日高优先级上限降级。",
+      "summary_cn": "本文研究个人 AI Agent 的采购市场设计，提出将情境匹配、反向评分与验证机制耦合的验收条件式采购市场，用于决定雇佣哪个 Agent、支付多少及其产出是否达标。在语言模型软件修复任务中，情境匹配能找出专家型 Agent，但未超越全局声誉的正确率；在写作与厂商调研中，基于档案的评审面板实现零误接受，且仅看实质内容的合约下误拒更低。重复市场模拟显示保守评分降低损害，但新进入者渠道弱、并发覆盖差。",
+      "tags": [
+        "Agent",
+        "Verification",
+        "Market Design",
+        "Eval",
+        "LLM Software Repair",
+        "Procurement"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "paper",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-11T05:00:00Z",
+    "raw_summary": "arXiv:2612.15861v1 Announce Type: new \nAbstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an acceptance-contingent procurement market. The analysis shows how verification can restore feasible trade by narrowing the gap between the payment needed to sustain effort and the buyer's willingness to pay. In language-model software repair, contextual matching recovered specialists without improving on global reputation in realized correctness. Output truncation made delivery central to the effort comparison. In writing and vendor research, the dossier-based panel recorded no false acceptances, and false rejection was lower under a substance-only contract. Ledger replay verified settlement invariants. Repeated-market simulations found lower harm under conservative scoring, but also weak entrant access and poor simultaneous coverage. Targeted qualification improved entry at a net-surplus cost over the simulated horizon.",
+    "related_items": [],
+    "source": "arXiv cs.AI",
+    "source_kind": "arxiv",
+    "source_priority": 3,
+    "source_tier": 1,
+    "title": "Personal Agent Market with Verification",
+    "url": "https://arxiv.org/abs/2612.15861"
+  },
+  {
+    "analysis": {
       "action": "精读并跟踪",
       "confidence": 4,
       "importance": 3,
@@ -788,6 +1015,39 @@
   },
   {
     "analysis": {
+      "action": "阅读原文并摘录调研结论",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "官方博客来源可信度较高，内容覆盖 Agent 工程实践调研与产品发布，契合用户对 Agent 方向的偏好；但属通讯汇总类内容，深度有限，故重要性定为 4 而非 5。；因每日高优先级上限降级。",
+      "summary_cn": "LangChain 发布 2026 年 12 月官方通讯，汇总 2027 年 Agent 工程现状报告的核心发现，基于 1100+ 名 Agent 工程师与高管的调研数据，同时介绍 LangSmith Managed Agents 与 Engine Goals 等新产品能力，反映 Agent 工程化落地趋势与工具链演进方向。",
+      "tags": [
+        "LangChain",
+        "Agent",
+        "LangSmith",
+        "行业调研",
+        "工程化"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-12T00:51:39Z",
+    "raw_summary": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
+    "related_items": [],
+    "source": "LangChain Blog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter"
+  },
+  {
+    "analysis": {
       "action": "read",
       "confidence": 4,
       "importance": 3,
@@ -822,6 +1082,105 @@
   },
   {
     "analysis": {
+      "action": "read",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "作者为知名从业者，属个人博客但内容为架构综述，可信度中上；主题偏宏观技术史，与 Agent/Coding/RAG 等偏好方向关联较弱，故重要性中等，建议作为背景阅读。",
+      "summary_cn": "Sebastian Raschka 在 Ahead of AI 撰文梳理现代 LLM 架构各组件的来源，追踪这些设计思想在美国与中国研究实验室之间的传播路径，揭示双方模型的相互借鉴关系，属于架构层面的技术综述与溯源分析，有助于理解中美模型技术演化的共同基础与差异。",
+      "tags": [
+        "LLM架构",
+        "中美模型",
+        "技术溯源",
+        "综述"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "paper",
+    "force_high": false,
+    "heuristic_score": 4,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-12T12:21:28Z",
+    "raw_summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+    "related_items": [],
+    "source": "Ahead of AI",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "How US and Chinese LLMs Build on Each Other",
+    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+  },
+  {
+    "analysis": {
+      "action": "verify",
+      "confidence": 3,
+      "importance": 3,
+      "reason": "涉及头部厂商新模型与显著成本下降、原生音视频能力和 Coding 代理（Codex、持久模式），与 Agent/Coding 偏好高度相关，具备较高关注价值；但来源为二手博客转述，缺少官方博客或文档链接，可信度受限，需先核实官方发布与技术细节后再决定是否深入跟进。；因每日高优先级上限降级。",
+      "summary_cn": "Latent Space 报道称 OpenAI 在 11 周年发布 GPT-6.3 Astra，宣称更聪明、每任务成本降低约三倍，原生支持音频与视频，3D 渲染能力突出，并具备持久模式。同期提到 Codex 全天候运行与内核基准测试的讨论。该消息属新闻/博客层面，尚无官方文档佐证，细节需核实。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "多模态",
+        "成本优化",
+        "Codex",
+        "模型发布"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 2,
+    "published_at": "2026-12-12T04:30:34Z",
+    "raw_summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+    "related_items": [],
+    "source": "Latent Space",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07"
+  },
+  {
+    "analysis": {
+      "action": "watch",
+      "confidence": 3,
+      "importance": 3,
+      "reason": "来源为行业媒体博客，属二手报道且缺少法案原文链接，可信度受限；内容聚焦开放权重监管而非 Agent/Coding/RAG 技术本身，但可能间接影响开源模型使用与部署合规，故建议持续关注法案进展。",
+      "summary_cn": "Latent Space 的 AINews 提到美国 TRACE Act 对开放权重模型的上传者与下载者设定了差异化规则，意味着下载开放权重也可能被追踪或追责。该法案可能影响开源模型的分发、合规与使用边界，对依赖开放权重的 Agent、RAG 与本地推理工作流带来潜在合规风险。",
+      "tags": [
+        "政策法规",
+        "开放权重",
+        "开源模型",
+        "合规",
+        "AINews"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 4,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-12T01:57:00Z",
+    "raw_summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+    "related_items": [],
+    "source": "Latent Space",
+    "source_kind": "blog",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b"
+  },
+  {
+    "analysis": {
       "action": "ignore",
       "confidence": 5,
       "importance": 2,
@@ -852,6 +1211,39 @@
     "source_tier": 2,
     "title": "Playground is expanding to more countries and languages around the world.",
     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion"
+  },
+  {
+    "analysis": {
+      "action": "ignore",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "官方 GitHub 发布页，可信度高，但内容为测试调整和依赖版本提升，仅一项关于 finish 信号的默认行为变更对 Agent/工具调用有轻微影响，不构成需要跟进的技术突破或重要变更。；常规版本/依赖更新降噪。",
+      "summary_cn": "LangChain 发布 langchain-openai 1.8.9，主要为测试维护与小版本修复：将 test_tool_use 固定到 Chat Completions、替换已下线的 gpt-5-nano 集成模型，并提升 LangSmith 与 LangGraph SDK 最低版本。唯一行为变更是在 OpenAI 官方 API 上默认要求 finish 信号，属于工具调用/Agent 链路的稳定性修补。",
+      "tags": [
+        "LangChain",
+        "OpenAI",
+        "版本发布",
+        "Agent",
+        "工具调用"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 2,
+    "published_at": "2026-12-12T00:52:06Z",
+    "raw_summary": "<p>Changes since langchain-openai==1.8.8</p>\n<p>test(openai): pin <code>test_tool_use</code> to Chat Completions (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42427\">#42427</a>)<br />\ntest(openai): replace retired gpt-5-nano integration model (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42426\">#42426</a>)<br />\nrelease(openai): 1.8.9 (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42424\">#42424</a>)<br />\nchore(core): bump LangSmith and LangGraph SDK minimums (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42383\">#42383</a>)<br />\nfeat(openai): require a finish signal by default on OpenAI's own API (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42351\">#42351</a>)</p>",
+    "related_items": [],
+    "source": "LangChain Releases",
+    "source_kind": "github",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "langchain-openai==1.8.9",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9"
   },
   {
     "analysis": {
@@ -1009,5 +1401,103 @@
     "source_tier": 1,
     "title": "@ai-sdk/svelte@4.0.346",
     "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fsvelte%404.0.346"
+  },
+  {
+    "analysis": {
+      "action": "info",
+      "confidence": 4,
+      "importance": 2,
+      "reason": "官方 GitHub Release 来源可信度高，但属补丁级版本更新，内容以 profile 刷新和依赖微调为主，对 Agent/RAG 技术演进影响有限，故重要性低。；常规版本/依赖更新降噪。",
+      "summary_cn": "LangChain 发布 langchain-fireworks 1.8.1，主要是一次维护性小版本：新增默认要求 finish 信号的特性，刷新模型 profile 数据，提升 LangSmith 与 LangGraph SDK 最低版本，并清理 Python 3.10 移除后的代码。整体不含重大架构变化。",
+      "tags": [
+        "LangChain",
+        "Fireworks",
+        "发布版本",
+        "依赖升级",
+        "模型配置"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-11T23:18:19Z",
+    "raw_summary": "<p>Changes since langchain-fireworks==1.8.0</p>\n<p>release(fireworks): 1.8.1 (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42425\">#42425</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42395\">#42395</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42374\">#42374</a>)<br />\nchore(core): bump LangSmith and LangGraph SDK minimums (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42383\">#42383</a>)<br />\nfeat(fireworks): require a finish signal by default (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42352\">#42352</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42282\">#42282</a>)<br />\nrefactor: cleanups after Python 3.10 removal (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/41860\">#41860</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42259\">#42259</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42230\">#42230</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42214\">#42214</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42203\">#42203</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42107\">#42107</a>)<br />\nchore(model-profiles): refresh model profile data (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42085\">#42085</a>)</p>",
+    "related_items": [],
+    "source": "LangChain Releases",
+    "source_kind": "github",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "langchain-fireworks==1.8.1",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1"
+  },
+  {
+    "analysis": {
+      "action": "ignore",
+      "confidence": 5,
+      "importance": 1,
+      "reason": "官方 GitHub 发布页，来源可信度高，但内容仅为内部 record 守卫重构与依赖版本同步的补丁更新，不含新能力、接口变更或性能改进，无实质技术价值，无需关注或跟进。；常规版本/依赖更新降噪。",
+      "summary_cn": "Vercel AI SDK 发布 @ai-sdk/workflow 2.0.127 补丁版本，主要将剩余的本地 record 类型守卫替换为共享的 isRecord 实现，并更新 ai@7.1.5、@ai-sdk/provider-utils@5.0.92 等依赖。属于内部重构与依赖同步，无新功能、无 API 变更，对使用者的实际行为影响极小。",
+      "tags": [
+        "Vercel AI SDK",
+        "Agent Workflow",
+        "版本发布",
+        "依赖更新",
+        "重构"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 2,
+    "published_at": "2026-12-12T03:01:22Z",
+    "raw_summary": "<h3>Patch Changes</h3>\n<ul>\n<li><a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/d18fcc946a91bcaed76ff549b0fe72f2e7e44d5d\"><tt>d18fcc9</tt></a>: refactor: replace remaining local record guards with shared <code>isRecord</code></li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/958a7bf14c54414dcb2cd813c0e56b1829b4ba3e\"><tt>958a7bf</tt></a>]</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/9ac8756875024da84b000df0cec623c3da44d235\"><tt>9ac8756</tt></a>]</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/d18fcc946a91bcaed76ff549b0fe72f2e7e44d5d\"><tt>d18fcc9</tt></a>]</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/8f41d40f2be8e3c7ed0471dd7b712d4cc676d419\"><tt>8f41d40</tt></a>]</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/2a7964ac7e2c0965a2ed4650c17fc71f2d97446a\"><tt>2a7964a</tt></a>]\n<ul>\n<li>ai@7.1.5</li>\n<li>@ai-sdk/provider-utils@5.0.92</li>\n</ul>\n</li>\n</ul>",
+    "related_items": [],
+    "source": "Vercel AI SDK Releases",
+    "source_kind": "github",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "@ai-sdk/workflow@2.0.127",
+    "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.127"
+  },
+  {
+    "analysis": {
+      "action": "ignore",
+      "confidence": 5,
+      "importance": 1,
+      "reason": "官方 GitHub Release 来源可信度高，但内容仅为传递性依赖版本升级的补丁发布，无新增能力、无行为变更、无 Agent/Coding/RAG/Eval/Reasoning 相关内容，信息价值极低，不具备跟踪或深入研究必要。；常规版本/依赖更新降噪。",
+      "summary_cn": "Vercel AI SDK 发布 @ai-sdk/zai@3.0.69 补丁版本，仅包含依赖更新：将 @ai-sdk/provider-utils 升级至 5.0.92、@ai-sdk/openai-compatible 升级至 3.0.105，无功能变更或 API 调整，属常规维护性发布，对使用 Z.ai 提供方的开发者影响有限。",
+      "tags": [
+        "Vercel AI SDK",
+        "依赖更新",
+        "补丁发布",
+        "开源仓库"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-12T03:01:32Z",
+    "raw_summary": "<h3>Patch Changes</h3>\n<ul>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/9ac8756875024da84b000df0cec623c3da44d235\"><tt>9ac8756</tt></a>]\n<ul>\n<li>@ai-sdk/provider-utils@5.0.92</li>\n<li>@ai-sdk/openai-compatible@3.0.105</li>\n</ul>\n</li>\n</ul>",
+    "related_items": [],
+    "source": "Vercel AI SDK Releases",
+    "source_kind": "github",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "@ai-sdk/zai@3.0.69",
+    "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.69"
   }
 ]
