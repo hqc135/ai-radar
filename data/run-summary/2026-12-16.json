@@ -1,12 +1,12 @@
 {
   "archive_path": "data/items/2026-12-16.json",
   "backfill_items": 0,
-  "candidates_new": 806,
-  "candidates_selected": 49,
-  "candidates_total": 812,
+  "candidates_new": 736,
+  "candidates_selected": 26,
+  "candidates_total": 759,
   "content_health": "ok",
   "estimated_llm_tokens": 20000,
-  "fallback_items": 29,
+  "fallback_items": 6,
   "fallback_lookback_used": false,
   "health_reasons": [
     "信息源抓取异常：失败 1 个，警告 1 个。"
@@ -15,33 +15,35 @@
   "llm_planned": 20,
   "llm_succeeded": 20,
   "lookback_hours": 36,
-  "low_quality_release_items": 2,
-  "low_quality_release_ratio": 0.043,
+  "low_quality_release_items": 0,
+  "low_quality_release_ratio": 0.0,
   "manual_items": 0,
   "must_read_items": 10,
-  "output_items": 47,
+  "output_items": 50,
   "output_path": "notes/daily/2026-12-16.md",
   "quality_needs_review": false,
   "quality_score": 97,
   "quality_signals": {
     "backfill_items": 0,
     "fallback_lookback_used": false,
-    "low_quality_release_items": 2,
-    "low_quality_release_ratio": 0.043,
+    "low_quality_release_items": 0,
+    "low_quality_release_ratio": 0.0,
     "min_daily_items": 8,
     "must_read_items": 10,
-    "output_items": 47,
+    "output_items": 50,
     "source_warnings": 1,
     "sources_failed": 1
   },
-  "rss_items": 812,
+  "rss_items": 759,
   "source_adjustments": {
     "Google AI Blog": 6,
     "Google Cloud AI and Machine Learning Blog": 6,
     "Hugging Face Blog": 6,
+    "LangChain Blog": 6,
     "LangChain Releases": 2,
     "Latent Space": 5,
     "OpenAI News": 9,
+    "Simon Willison AI": 5,
     "Vercel AI SDK Releases": 2,
     "Vercel Changelog": 6,
     "arXiv cs.AI": 6,
@@ -49,7 +51,7 @@
     "arXiv cs.LG": 6
   },
   "source_failures": [
-    "arXiv cs.LG"
+    "arXiv cs.CL"
   ],
   "source_warning_names": [
     "LangChain Changelog"
