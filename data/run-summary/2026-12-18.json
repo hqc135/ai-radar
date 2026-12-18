@@ -1,0 +1,65 @@
+{
+  "archive_path": "data/items/2026-12-18.json",
+  "backfill_items": 0,
+  "candidates_new": 33,
+  "candidates_selected": 25,
+  "candidates_total": 43,
+  "content_health": "ok",
+  "estimated_llm_tokens": 20000,
+  "fallback_items": 5,
+  "fallback_lookback_used": false,
+  "health_reasons": [
+    "信息源抓取异常：失败 3 个，警告 2 个。"
+  ],
+  "llm_failed": 0,
+  "llm_planned": 20,
+  "llm_succeeded": 20,
+  "lookback_hours": 36,
+  "low_quality_release_items": 3,
+  "low_quality_release_ratio": 0.12,
+  "manual_items": 0,
+  "must_read_items": 6,
+  "output_items": 25,
+  "output_path": "notes/daily/2026-12-18.md",
+  "quality_needs_review": false,
+  "quality_score": 93,
+  "quality_signals": {
+    "backfill_items": 0,
+    "fallback_lookback_used": false,
+    "low_quality_release_items": 3,
+    "low_quality_release_ratio": 0.12,
+    "min_daily_items": 8,
+    "must_read_items": 6,
+    "output_items": 25,
+    "source_warnings": 2,
+    "sources_failed": 3
+  },
+  "rss_items": 43,
+  "source_adjustments": {
+    "Anthropic Python SDK Releases": 2,
+    "Google AI Blog": 6,
+    "Google Cloud AI and Machine Learning Blog": 6,
+    "Hugging Face Blog": 6,
+    "LangChain Blog": 6,
+    "LangChain Releases": 2,
+    "OpenAI News": 9,
+    "Vercel AI SDK Releases": 2,
+    "Vercel Changelog": 6,
+    "arXiv cs.AI": 6,
+    "arXiv cs.CL": 6,
+    "arXiv cs.LG": 6
+  },
+  "source_failures": [
+    "arXiv cs.CL",
+    "arXiv cs.AI",
+    "arXiv cs.LG"
+  ],
+  "source_warning_names": [
+    "Google DeepMind Blog",
+    "LangChain Changelog"
+  ],
+  "source_warnings": 2,
+  "sources_failed": 3,
+  "sources_success": 23,
+  "sources_total": 26
+}
