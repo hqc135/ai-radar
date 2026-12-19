@@ -1,0 +1,61 @@
+{
+  "archive_path": "data/items/2026-12-19.json",
+  "backfill_items": 0,
+  "candidates_new": 64,
+  "candidates_selected": 38,
+  "candidates_total": 78,
+  "content_health": "ok",
+  "estimated_llm_tokens": 20000,
+  "fallback_items": 18,
+  "fallback_lookback_used": false,
+  "health_reasons": [
+    "信息源抓取异常：失败 2 个，警告 1 个。"
+  ],
+  "llm_failed": 0,
+  "llm_planned": 20,
+  "llm_succeeded": 20,
+  "lookback_hours": 36,
+  "low_quality_release_items": 2,
+  "low_quality_release_ratio": 0.054,
+  "manual_items": 0,
+  "must_read_items": 10,
+  "output_items": 37,
+  "output_path": "notes/daily/2026-12-19.md",
+  "quality_needs_review": false,
+  "quality_score": 96,
+  "quality_signals": {
+    "backfill_items": 0,
+    "fallback_lookback_used": false,
+    "low_quality_release_items": 2,
+    "low_quality_release_ratio": 0.054,
+    "min_daily_items": 8,
+    "must_read_items": 10,
+    "output_items": 37,
+    "source_warnings": 1,
+    "sources_failed": 2
+  },
+  "rss_items": 78,
+  "source_adjustments": {
+    "Google AI Blog": 6,
+    "Google Cloud AI and Machine Learning Blog": 6,
+    "Hugging Face Blog": 6,
+    "LangChain Blog": 6,
+    "OpenAI News": 9,
+    "Vercel AI SDK Releases": 2,
+    "Vercel Changelog": 6,
+    "arXiv cs.AI": 6,
+    "arXiv cs.CL": 4,
+    "arXiv cs.LG": 6
+  },
+  "source_failures": [
+    "arXiv cs.CL",
+    "arXiv cs.LG"
+  ],
+  "source_warning_names": [
+    "LangChain Changelog"
+  ],
+  "source_warnings": 1,
+  "sources_failed": 2,
+  "sources_success": 24,
+  "sources_total": 26
+}
