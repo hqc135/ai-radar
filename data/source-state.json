@@ -1,14 +1,12 @@
 {
   "last_quality": {
     "content_health": "ok",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "needs_review": false,
     "reasons": [
-      "低质量 release 占比 46% 偏高，下一轮会压低噪音源限额。",
-      "新内容偏少，已自动把回看窗口扩展到 72 小时。",
       "信息源抓取异常：失败 3 个，警告 1 个。"
     ],
-    "score": 79
+    "score": 94
   },
   "sources": {
     "Ahead of AI": {
@@ -16,15 +14,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 0,
           "failed": 0,
@@ -122,26 +111,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 1
+      "output_items_7d": 2
     },
     "Anthropic Claude Code Releases": {
       "current_adjusted_daily_limit": 6,
-      "effective_items_7d": 4,
+      "effective_items_7d": 5,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 1,
-          "failed": 0,
-          "must_read_items": 1,
-          "noise_items": 0,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 1,
@@ -240,26 +229,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 1,
+          "failed": 0,
+          "must_read_items": 1,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 4
+      "output_items_7d": 5
     },
     "Anthropic News": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 0,
           "failed": 0,
@@ -351,6 +340,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -365,18 +363,9 @@
     },
     "Anthropic Python SDK Releases": {
       "current_adjusted_daily_limit": 2,
-      "effective_items_7d": 2,
+      "effective_items_7d": 3,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 1,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -475,25 +464,25 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 1,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 1,
-      "noise_ratio_7d": 0.333,
-      "output_items_7d": 3
+      "noise_ratio_7d": 0.25,
+      "output_items_7d": 4
     },
     "Cursor Changelog": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -586,6 +575,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -603,15 +601,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 0,
           "failed": 0,
@@ -703,6 +692,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -720,15 +718,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 0,
           "failed": 0,
@@ -826,6 +815,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -834,18 +832,9 @@
     },
     "Google AI Blog": {
       "current_adjusted_daily_limit": 6,
-      "effective_items_7d": 6,
+      "effective_items_7d": 7,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 1,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 1,
@@ -944,26 +933,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 1,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 7
+      "output_items_7d": 8
     },
     "Google Cloud AI and Machine Learning Blog": {
       "current_adjusted_daily_limit": 6,
-      "effective_items_7d": 6,
+      "effective_items_7d": 7,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 2,
-          "failed": 0,
-          "must_read_items": 2,
-          "noise_items": 0,
-          "output_items": 2,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 3,
@@ -1062,26 +1051,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 1,
+          "failed": 0,
+          "must_read_items": 1,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 7
+      "output_items_7d": 8
     },
     "Google DeepMind Blog": {
       "effective_items_7d": 2,
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 0,
           "failed": 0,
@@ -1173,6 +1162,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -1190,15 +1188,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 1,
           "failed": 0,
@@ -1296,6 +1285,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -1304,18 +1302,9 @@
     },
     "Hugging Face Blog": {
       "current_adjusted_daily_limit": 6,
-      "effective_items_7d": 8,
+      "effective_items_7d": 10,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 1,
@@ -1414,26 +1403,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 2,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 2,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 8
+      "output_items_7d": 10
     },
     "LangChain Blog": {
       "current_adjusted_daily_limit": 6,
-      "effective_items_7d": 18,
+      "effective_items_7d": 24,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 3,
@@ -1532,25 +1521,25 @@
           "noise_items": 0,
           "output_items": 6,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 6,
+          "failed": 0,
+          "must_read_items": 4,
+          "noise_items": 0,
+          "output_items": 6,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 18
+      "output_items_7d": 24
     },
     "LangChain Changelog": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 1
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -1649,6 +1638,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 1
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 1
         }
       ],
       "noise_items_7d": 0,
@@ -1657,18 +1655,9 @@
     },
     "LangChain Releases": {
       "current_adjusted_daily_limit": 2,
-      "effective_items_7d": 4,
+      "effective_items_7d": 5,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 1,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -1767,26 +1756,26 @@
           "noise_items": 3,
           "output_items": 3,
           "warning": 0
-        }
-      ],
-      "noise_items_7d": 3,
-      "noise_ratio_7d": 0.429,
-      "output_items_7d": 7
-    },
-    "Latent Space": {
-      "current_adjusted_daily_limit": 5,
-      "effective_items_7d": 4,
-      "failures_7d": 0,
-      "history": [
+        },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-22",
           "effective_items": 1,
           "failed": 0,
           "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 1,
+          "noise_items": 1,
+          "output_items": 2,
           "warning": 0
-        },
+        }
+      ],
+      "noise_items_7d": 4,
+      "noise_ratio_7d": 0.444,
+      "output_items_7d": 9
+    },
+    "Latent Space": {
+      "current_adjusted_daily_limit": 5,
+      "effective_items_7d": 6,
+      "failures_7d": 0,
+      "history": [
         {
           "date": "2026-12-09",
           "effective_items": 3,
@@ -1885,25 +1874,25 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 2,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 2,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 7
+      "output_items_7d": 9
     },
     "LlamaIndex Blog": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -1996,6 +1985,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2013,15 +2011,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 0,
           "failed": 0,
@@ -2113,6 +2102,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2130,15 +2128,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-09",
           "effective_items": 0,
           "failed": 0,
@@ -2230,6 +2219,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2243,18 +2241,9 @@
       "output_items_7d": 1
     },
     "OpenAI Agents Python Releases": {
-      "effective_items_7d": 2,
+      "effective_items_7d": 3,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 1,
-          "failed": 0,
-          "must_read_items": 1,
-          "noise_items": 0,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 1,
@@ -2353,26 +2342,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 1,
+          "failed": 0,
+          "must_read_items": 1,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 2
+      "output_items_7d": 3
     },
     "OpenAI News": {
       "current_adjusted_daily_limit": 9,
-      "effective_items_7d": 17,
+      "effective_items_7d": 22,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 3,
@@ -2471,26 +2460,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 5,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 5,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 19
+      "output_items_7d": 24
     },
     "OpenAI Node SDK Releases": {
       "current_adjusted_daily_limit": 2,
       "effective_items_7d": 4,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -2589,6 +2578,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 1,
@@ -2600,15 +2598,6 @@
       "effective_items_7d": 4,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 1,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -2701,6 +2690,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2715,18 +2713,9 @@
     },
     "Simon Willison AI": {
       "current_adjusted_daily_limit": 5,
-      "effective_items_7d": 4,
+      "effective_items_7d": 6,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 2,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 2,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 2,
@@ -2825,25 +2814,25 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 2,
+          "failed": 0,
+          "must_read_items": 1,
+          "noise_items": 0,
+          "output_items": 2,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 5
+      "output_items_7d": 7
     },
     "The Gradient": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -2936,6 +2925,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2953,15 +2951,6 @@
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -3060,26 +3049,26 @@
           "noise_items": 2,
           "output_items": 2,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 2,
+          "output_items": 2,
+          "warning": 0
         }
       ],
-      "noise_items_7d": 10,
+      "noise_items_7d": 12,
       "noise_ratio_7d": 1.0,
-      "output_items_7d": 10
+      "output_items_7d": 12
     },
     "Vercel Changelog": {
       "current_adjusted_daily_limit": 6,
-      "effective_items_7d": 22,
+      "effective_items_7d": 27,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 2,
-          "failed": 0,
-          "must_read_items": 1,
-          "noise_items": 0,
-          "output_items": 2,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 2,
@@ -3178,25 +3167,25 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 5,
+          "failed": 0,
+          "must_read_items": 2,
+          "noise_items": 0,
+          "output_items": 6,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 26
+      "output_items_7d": 32
     },
     "Windsurf Changelog": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -3295,6 +3284,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -3304,17 +3302,8 @@
     "arXiv cs.AI": {
       "current_adjusted_daily_limit": 6,
       "effective_items_7d": 13,
-      "failures_7d": 3,
+      "failures_7d": 4,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 6,
@@ -3413,6 +3402,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 1,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -3422,17 +3420,8 @@
     "arXiv cs.CL": {
       "current_adjusted_daily_limit": 4,
       "effective_items_7d": 0,
-      "failures_7d": 6,
+      "failures_7d": 7,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 1,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 6,
@@ -3531,6 +3520,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-22",
+          "effective_items": 0,
+          "failed": 1,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -3540,17 +3538,8 @@
     "arXiv cs.LG": {
       "current_adjusted_daily_limit": 6,
       "effective_items_7d": 5,
-      "failures_7d": 5,
+      "failures_7d": 6,
       "history": [
-        {
-          "date": "2026-12-08",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-09",
           "effective_items": 0,
@@ -3643,6 +3632,15 @@
         },
         {
           "date": "2026-12-21",
+          "effective_items": 0,
+          "failed": 1,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-22",
           "effective_items": 0,
           "failed": 1,
           "must_read_items": 0,
