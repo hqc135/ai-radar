@@ -1,0 +1,576 @@
+[
+  {
+    "analysis": {
+      "action": "建议关注并评估升级，尤其是依赖长时响应续跑、流式中间件与工具调用稳定性的 Agent 场景；需注意 stop_details 变为 union 类型带来的兼容性改动。",
+      "confidence": 5,
+      "importance": 4,
+      "reason": "官方 GitHub Release，可信度最高；resumption、BetaAutoResumeMiddleware 与流式不完整块处理直接提升长时 Agent/工具调用可靠性，契合用户对 Agent、Coding 与工具链的偏好，但属 SDK 增量更新而非范式级突破，故重要性定为 4。",
+      "summary_cn": "Anthropic Python SDK v2.25.0 发布，新增 Claude Tag Bundle 凭证与域名管理、响应中断后续跑（resumption）及 server_timeout_minutes 服务端超时设置，新增 BetaAutoResumeMiddleware 自动续跑中间件，并支持流式不完整内容块与重放输出处理、线程按 token 续接回合；另修复云平台客户端及本地文件处理等多项问题，对构建长时 Agent 调用与流式工具链直接相关。",
+      "tags": [
+        "Anthropic",
+        "SDK",
+        "Agent",
+        "Streaming",
+        "Tool-Use",
+        "Release"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-22T18:33:11Z",
+    "raw_summary": "<h3>Features</h3>\n<ul>\n<li>\n<p><strong>api:</strong> add schema_enforcement_failed to the beta stop_details types</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for Claude Tag Bundle credentials and domains</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for creating and renaming Claude Tag Bundles</p>\n</li>\n<li>\n<p><strong>api:</strong> add support for resumption and server timeouts</p>\n<p>Send the <code>resumption-2026-10-08</code> beta and enable <code>resumption</code> to continue a response that stopped at a limit. <code>server_timeout_minutes</code> sets how long the server works on a request. In the beta types, <code>stop_details</code> is now a union, so check its type before reading a refusal's fields.</p>\n</li>\n<li>\n<p><strong>middleware:</strong> add BetaAutoResumeMiddleware</p>\n</li>\n<li>\n<p><strong>streaming:</strong> handle incomplete blocks and replayed output</p>\n<p>The <code>content_block</code> of the beta <code>content_block_stop</code> event can now also be a <code>BetaIncompleteContentBlock</code>, which it is when a block was cut off with <code>resumption</code> enabled.</p>\n</li>\n<li>\n<p><strong>threads:</strong> resume a turn from its token</p>\n</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>client:</strong> always send raw requests from the cloud platform clients</li>\n<li><strong>client:</strong> correct recent regressions in local file handling</li>\n<li><strong>client:</strong> hide the methods that a cloud platform lacks from its client</li>\n<li><strong>tools:</strong> continue a paused turn before a new tool runner sends tool changes or a compaction</li>\n<li><strong>vertex:</strong> send raw requests for <code>/v1/</code> paths to the right URL</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>docs:</strong> describe how analytics reports round date ranges</li>\n</ul>\n<h3>Documentation</h3>\n<ul>\n<li><strong>api:</strong> describe who can set Workspace safeguards_storage to none</li>\n<li><strong>api:</strong> say when analytics reports withhold a former member's email address</li>\n<li><strong>examples:</strong> use Claude Opus 5.6 and Sonnet 5.6</li>\n</ul>",
+    "related_items": [],
+    "source": "Anthropic Python SDK Releases",
+    "source_kind": "github",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "v2.25.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0"
+  },
+  {
+    "analysis": {
+      "action": "建议收录并精读，可整理为实现内部编码 Agent 的架构参考。",
+      "confidence": 4,
+      "importance": 4,
+      "reason": "来源为 LangChain 官方博客，可信度较高；主题直接契合用户对 Coding/Agent 的偏好，且沙箱执行加 PR 人工审批的模式对构建企业级编码 Agent 有较高工程参考价值。",
+      "summary_cn": "LangChain 官方博客发布分步指南，介绍如何用 LangSmith Managed Agents 构建企业内部编码 Agent：Agent 在沙箱中编写代码，自动提交 Pull Request，并交由人工审批合并，涵盖架构、工具调用与安全隔离实践。",
+      "tags": [
+        "Coding Agent",
+        "LangSmith",
+        "LangChain",
+        "代码生成",
+        "沙箱安全",
+        "人机协同",
+        "官方教程"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-22T22:56:20Z",
+    "raw_summary": "A step-by-step guide to building a company coding agent with LangSmith Managed Agents that writes code in a sandbox and opens pull requests for human approval.",
+    "related_items": [],
+    "source": "LangChain Blog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 2,
+    "title": "How to Build a Company Coding Agent with LangSmith",
+    "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
+  },
+  {
+    "analysis": {
+      "action": "建议纳入 Agent 安全与生产化资料库，关注后续完整技术报告与基准测试；暂不作为实现选型直接依据。",
+      "confidence": 4,
+      "importance": 4,
+      "reason": "来源为 DeepMind 官方博客，可信度较高；主题切中用户关注的 Agent 方向，解决自主代理运行时安全监督痛点，具备产业参考价值。因是早期评估且缺独立数据，重要性定为 4 而非 5。",
+      "summary_cn": "Google DeepMind 官方博客介绍其内置安全监督代理的早期评估，展示面向 AI 代理的实时安全监控能力。该能力直接关联 Agent 自主执行中的风险控制与可信部署，对 H/Agent 系统治理有参考价值；但目前仅属早期评估，缺量化基准、误报率与对照数据，应用成熟度有限。",
+      "tags": [
+        "Agent",
+        "安全对齐",
+        "AI治理",
+        "部署评估"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-22T14:02:46Z",
+    "raw_summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "related_items": [],
+    "source": "Google DeepMind Blog",
+    "source_kind": "official",
+    "source_priority": 5,
+    "source_tier": 2,
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+  },
+  {
+    "analysis": {
+      "action": "记录并关注，若使用 Vercel 需核对团队创建时间与 Agent 自动调查开关，评估成本影响",
+      "confidence": 5,
+      "importance": 3,
+      "reason": "官方一手来源可信度高，属 Agent 产品计费变更，与 Agent 可观测及自动化调查直接相关，但仅影响 Vercel 平台用户且偏向商务定价，重要性中等",
+      "summary_cn": "Vercel 官方更新 Observability Plus 计费策略：2026年12月22日后新建团队不再赠送每周期10次 Vercel Agent 调查额度，首次调查（自动或手动）即按 Agent 标准计费；存量团队保留原额度与价格。启用后 Agent 默认自动调查 High 及以上告警，可在设置中选择项目与严重级别或关闭 Investigate Anomalies。",
+      "tags": [
+        "Vercel",
+        "Agent",
+        "Observability",
+        "定价",
+        "告警调查"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-22T22:00:00Z",
+    "raw_summary": "<p>For teams created on or after December 22, <a href=\"https://vercel.com/docs/observability/observability-plus\">Observability Plus</a> will no longer include 10 <a href=\"https://vercel.com/docs/agent/investigation\">Vercel Agent Investigations</a> per billing cycle. Existing teams keep their current allowance and pricing.</p><p>For new teams, <a href=\"https://vercel.com/docs/agent/pricing\">standard Vercel Agent pricing</a> applies from the first investigation, whether it runs automatically or or is started manually.</p><p>With Observability Plus and Vercel Agent enabled, Vercel Agent automatically investigates alerts with an initial severity of High or above by default. </p><p>In <a href=\"https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fsettings%2Fagent&amp;title=Go+to+Agent+settings\">Agent settings</a>, you can choose which projects and alert severities trigger investigations or turn off <b>Investigate Anomalies</b> altogether. You can also <a href=\"https://vercel.com/docs/agent/investigation\">run investigations manually</a>.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus\">Read more</a>\n          </p>",
+    "related_items": [],
+    "source": "Vercel Changelog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "Updates to Vercel Agent Investigations in Observability Plus",
+    "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus"
+  },
+  {
+    "analysis": {
+      "action": "归档",
+      "confidence": 5,
+      "importance": 3,
+      "reason": "来源为 OpenAI 官方新闻，可信度高，但属于垂直行业产品更新，与用户关注的 Agent、Coding、RAG、Eval、Reasoning 核心方向关联较弱，仅在金融搜索与推理层面有一定参考价值，建议归档观察而非优先深读。",
+      "summary_cn": "OpenAI 官方博客发布金融服务业版 ChatGPT 更新，引入 GPT-6.3 Astra 模型，强调更强的金融推理、改进的金融检索、公司筛选工具及扩展的金融数据覆盖，面向行业场景的垂直化产品升级。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "垂直行业",
+        "金融推理",
+        "产品发布",
+        "官方博客"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 4,
+    "published_at": "2026-12-22T19:00:00Z",
+    "raw_summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+    "related_items": [],
+    "source": "OpenAI News",
+    "source_kind": "official",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+    "analysis": {
+      "action": "记录更新日志并升级依赖版本，重点关注结构化输出解析修复对现有链路的兼容性",
+      "confidence": 5,
+      "importance": 3,
+      "reason": "官方 GitHub 发布，来源可信；涉及新 Claude 模型支持与结构化输出解析的关键 bug 修复，对使用 langchain-anthropic 的 Coding/Agent 场景有实际价值，但属常规版本迭代，影响范围有限。",
+      "summary_cn": "LangChain 官方发布 langchain-anthropic 1.9.3：新增对 Claude Opus 5.6 与 Sonnet 5.6 的支持，并修复结构化输出解析问题，改为从最后一个文本块提取结果，提升多文本块响应下的结构化输出稳定性。",
+      "tags": [
+        "LangChain",
+        "Anthropic",
+        "Claude",
+        "结构化输出",
+        "版本发布"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-22T16:07:05Z",
+    "raw_summary": "<p>Changes since langchain-anthropic==1.9.2</p>\n<p>release(anthropic): 1.9.3 (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42594\">#42594</a>)<br />\nfix(anthropic,langchain): parse structured output from the last text block (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42593\">#42593</a>)<br />\nfeat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 (<a class=\"issue-link js-issue-link\" href=\"https://github.com/langchain-ai/langchain/pull/42592\">#42592</a>)</p>",
+    "related_items": [],
+    "source": "LangChain Releases",
+    "source_kind": "github",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "langchain-anthropic==1.9.3",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3"
+  },
+  {
+    "analysis": {
+      "action": "curate",
+      "confidence": 5,
+      "importance": 3,
+      "reason": "官方来源 tier 1、可信度满分，属治理与安全方法更新，对企业安全评估/发布流程有参考价值；但非 Agent、Coding、RAG 等核心偏好领域，且摘要信息量有限，建议作为次要条目收录并补充正文要点，不进入高优先级推送。",
+      "summary_cn": "OpenAI 官方博客发布安全案例（safety cases）方法更新，说明其如何用安全案例决定训练任务的启动或暂停，涵盖对齐、封闭隔离与监控三类评估。属官方一手文档，可信度高；但内容偏安全治理政策，与 Agent、Coding、RAG、Eval 等用户偏好仅弱相关，且与现有评测体系建设可作参考。",
+      "tags": [
+        "OpenAI",
+        "AI安全",
+        "安全案例",
+        "对齐",
+        "模型治理",
+        "Eval"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-22T12:00:00Z",
+    "raw_summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+    "related_items": [],
+    "source": "OpenAI News",
+    "source_kind": "official",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update"
+  },
+  {
+    "analysis": {
+      "action": "可关注；适合评估、分类等大批量异步任务的团队可在非 ZDR 场景试点，先核对模型支持与数据留存要求。",
+      "confidence": 4,
+      "importance": 3,
+      "reason": "官方 changelog，信息可信；批处理对评估与批量抽取工作流有实际价值，但属网关产品能力扩展而非模型/方法突破，且受 ZDR 限制，重要性中等。",
+      "summary_cn": "Vercel AI Gateway 上线批处理 Beta，支持评估、分类、批量抽取等异步文本生成任务，按各提供商折扣批价计费且不加价。Vercel 不存储载荷，请求直连原生 Batch API；兼容 OpenAI Batch 与 Anthropic Message Batches，改 baseURL 即可迁移，也可用 AI SDK 统一编排并配 webhook。需注意批次不适用 ZDR 与 Audited ZDR。",
+      "tags": [
+        "Vercel",
+        "AI Gateway",
+        "批处理",
+        "Eval",
+        "Agent基础设施",
+        "SDK"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 8,
+    "published_at": "2026-12-22T17:00:00Z",
+    "raw_summary": "<p><a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing\">Batch processing</a> is now available in beta on <a href=\"https://vercel.com/ai-gateway\">AI Gateway</a> for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing#pricing\">discounted batch prices</a>.</p><ul><li><p><b>Zero payload storage on Vercel:</b> AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses.</p></li><li><p><b>Drop-in SDKs and AI SDK:</b> Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by changing <code>baseURL</code>, or run one AI SDK pipeline across all <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing#supported-models\">batch-capable models</a> with <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing#webhooks\">webhooks</a>.</p></li><li><p><b>Unified spend and controls:</b> Track batch usage alongside synchronous traffic at zero markup using your existing API key budgets, team-level <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing#byok\">BYOK</a>, and <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing#regional-inference\">regional inference</a> where supported.</p></li></ul><h2>Get started</h2><p>Submit a batch using the AI SDK, Anthropic Message Batches, or OpenAI Batch APIs with any <a href=\"https://vercel.com/ai-gateway/models?batch=true\">batch-capable model</a>. Batches finish within 24 hours:</p><div></div><p>Every request in a batch uses one model, and results may return out of order, so match outputs by <code>id</code> or <code>custom_id</code>.</p><p>Because upstream providers store batch inputs and outputs until results are retrieved or expire (retention windows vary by provider), batch processing does not qualify for <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing#zero-data-retention\">Zero Data Retention</a> or <a href=\"https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr\">Audited ZDR</a>, and requests fail at submission if either setting is active.</p><h2>Run batches from Vercel Workflows</h2><p>Pair batch processing with <a href=\"https://vercel.com/docs/workflows\">Vercel Workflows</a> to run durable multi-step pipelines without a polling loop. Create a <a href=\"https://workflow-sdk.dev/docs/foundations/hooks\">Workflow SDK webhook</a> with <code>createWebhook({ respondWith: 'manual' })</code>, pass <code>webhook.url</code> as <code>webhookUrl</code> to <code>startBatch</code>, and verify callbacks in a step with <code>verifyGatewayWebhook</code>:</p><div></div><p>See the <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing#running-a-batch-from-a-vercel-workflow\">Vercel Workflow batch example</a> for complete error handling and step definitions, or read the <a href=\"https://vercel.com/docs/ai-gateway/models-and-providers/batch-processing\">batch processing documentation</a> for pricing, webhooks, and retrieving results in each format.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway\">Read more</a>\n          </p>",
+    "related_items": [],
+    "source": "Vercel Changelog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "Batch processing now available in beta on AI Gateway",
+    "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
+  },
+  {
+    "analysis": {
+      "action": "可跳过，仅在维护 OpenAI Python SDK 或需使用新增成本过滤、图像编辑及重试限流控制时查阅发布说明。",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "来源为官方 GitHub Release，可信度高；但属于常规 SDK 版本更新，主要是 API 能力、限流与 bug 修复，对 Agent、RAG、Eval 或 Coding 研究方向整体影响有限，且未提供重大架构或模型能力变化。；已合并同事件来源：OpenAI Python SDK Releases。",
+      "summary_cn": "OpenAI Python SDK 发布 v3.75.0，新增模型系列与 API 来源成本过滤、按已保存请求 ID 或图片引用进行图像编辑，并在 Embeddings/Responses 异步 worker 间共享计费暂停与限流节奏，同时限制服务端 429 重试截止时间，并修复计费拒绝、Pydantic 标签联合编码等问题。",
+      "tags": [
+        "OpenAI SDK",
+        "Python",
+        "API",
+        "Embeddings",
+        "限流重试",
+        "图像编辑"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 2,
+    "published_at": "2026-12-22T19:29:29Z",
+    "raw_summary": "<h2><a href=\"https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0\">3.75.0</a> (2026-12-22)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> add model family and API source cost filters (<a href=\"https://github.com/openai/openai-python/issues/4434\">#4434</a>) (<a href=\"https://github.com/openai/openai-python/commit/0f1856bcae86860967a1025f242cc92c9aae57e5\">0f1856b</a>)</li>\n<li><strong>api:</strong> support image edits by saved request ID or image reference (<a href=\"https://github.com/openai/openai-python/issues/4543\">#4543</a>) (<a href=\"https://github.com/openai/openai-python/commit/309c25535c453c73124d7e5fa7e1cd10e0ebe759\">309c255</a>)</li>\n<li><strong>embeddings:</strong> share verified billing pauses across async workers (<a href=\"https://github.com/openai/openai-python/issues/4528\">#4528</a>) (<a href=\"https://github.com/openai/openai-python/commit/16c8f487853b7a69793ac5ab35104e3178a24d73\">16c8f48</a>)</li>\n<li><strong>examples:</strong> pace Responses workers sharing rate limits (<a href=\"https://github.com/openai/openai-python/issues/4512\">#4512</a>) (<a href=\"https://github.com/openai/openai-python/commit/f1bed0b29f822c69cb6a915856440b3c64ad69cc\">f1bed0b</a>)</li>\n<li><strong>examples:</strong> share verified billing pauses across embedding workers (<a href=\"https://github.com/openai/openai-python/issues/4511\">#4511</a>) (<a href=\"https://github.com/openai/openai-python/commit/d6988336872dff5dea0b4c030fdc8ee951ce3b8d\">d698833</a>)</li>\n<li><strong>examples:</strong> share verified billing pauses across Responses workers (<a href=\"https://github.com/openai/openai-python/issues/4524\">#4524</a>) (<a href=\"https://github.com/openai/openai-python/commit/de8493fc149643b6cd84e5fb3d097d3d2ead0ace\">de8493f</a>)</li>\n<li>set a deadline for server-directed 429 retries (<a href=\"https://github.com/openai/openai-python/issues/4544\">#4544</a>) (<a href=\"https://github.com/openai/openai-python/commit/e492c7123e5eb0b198130307a176d25fc107c85f\">e492c71</a>)</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>embeddings:</strong> preserve a second billing denial from a recovery probe (<a href=\"https://github.com/openai/openai-python/issues/4532\">#4532</a>) (<a href=\"https://github.com/openai/openai-python/commit/4bcb889e113db223b1cf53fd71d819347420df8d\">4bcb889</a>)</li>\n<li>encode disjoint Pydantic tagged unions with anyOf (<a href=\"https://github.com/openai/openai-python/issues/4531\">#4531</a>) (<a href=\"https://github.com/openai/openai-python/commit/e577c4efa943465b8bebca81345bc3f86116b065\">e577c4e</a>)</li>\n<li><strong>examples:</strong> check legacy Chat image URLs at their original path (<a href=\"https://github.com/openai/openai-python/issues/4530\">#4530</a>) (<a href=\"https://github.com/openai/openai-python/commit/222b5549ae6e016b1dae31b78ebb59a88bff3ea7\">222b554</a>)</li>\n<li><strong>examples:</strong> direct organization spend limit notices to the right owner (<a href=\"https://github.com/openai/openai-python/issues/4519\">#4519</a>) (<a href=\"https://github.com/openai/openai-python/commit/ba1894f155e8a94d5e621f98f9be713302018703\">ba1894f</a>)</li>\n<li><strong>examples:</strong> honor long decimal waits in both rate-limit queues (<a href=\"https://github.com/openai/openai-python/issues/4527\">#4527</a>) (<a href=\"https://github.com/openai/openai-python/commit/09f0c38b5813b60b197fb338387266e07dcdb445\">09f0c38</a>)</li>\n<li><strong>examples:</strong> honor rate-limit waits for peers when retries stop (<a href=\"https://github.com/openai/openai-python/issues/4521\">#4521</a>) (<a href=\"https://github.com/openai/openai-python/commit/177ea3d3e3bac0cbe0dd1bd39ba53b4b3af4f9fc\">177ea3d</a>)</li>\n<li><strong>examples:</strong> keep ambiguous embedding billing replies out of retries and pauses (<a href=\"https://github.com/openai/openai-python/issues/4522\">#4522</a>) (<a href=\"https://github.com/openai/openai-python/commit/2b63d56f076d2d79af036729efd11d026252e42a\">2b63d56</a>)</li>\n<li><strong>examples:</strong> keep ambiguous Flex replies out of the retry queue (<a href=\"https://github.com/openai/openai-python/issues/4513\">#4513</a>) (<a href=\"https://github.com/openai/openai-python/commit/223eabe3aa2df9414021062b476f0c50a7afcb3a\">223eabe</a>)</li>\n<li><strong>examples:</strong> keep conflicting embedding throttles out of retries (<a href=\"https://github.com/openai/openai-python/issues/4514\">#4514</a>) (<a href=\"https://github.com/openai/openai-python/commit/0d8e91fd24caf91235f3f831e7e756fd4ec045fe\">0d8e91f</a>)</li>\n<li><strong>examples:</strong> keep embedding jobs running when a billing denial names another scope (<a href=\"https://github.com/openai/openai-python/issues/4509\">#4509</a>) (<a href=\"https://github.com/openai/openai-python/commit/6eac0e853af98b1b110fa9cb6066e1e4c54c6115\">6eac0e8</a>)</li>\n<li><strong>examples:</strong> keep oversized embedding jobs from blocking peers (<a href=\"https://github.com/openai/openai-python/issues/4510\">#4510</a>) (<a href=\"https://github.com/openai/openai-python/commit/9c9aeb0190191aa1cb9606968ecb6d0f471f9374\">9c9aeb0</a>)</li>\n<li><strong>examples:</strong> Keep the Flex queue running after an unreadable reply (<a href=\"https://github.com/openai/openai-python/issues/4515\">#4515</a>) (<a href=\"https://github.com/openai/openai-python/commit/e9c1970378fa9585acc15eb10f000b56a8243dd2\">e9c1970</a>)</li>\n<li><strong>examples:</strong> Preserve safe Flex retries on unrecognized retry headers (<a href=\"https://github.com/openai/openai-python/issues/4517\">#4517</a>) (<a href=\"https://github.com/openai/openai-python/commit/da79333394eaad9c64a4d277cd0ddfcd2562f413\">da79333</a>)</li>\n<li><strong>examples:</strong> report missing targets for strict schema references (<a href=\"https://github.com/openai/openai-python/issues/4516\">#4516</a>) (<a href=\"https://github.com/openai/openai-python/commit/76efda3ffa2ccc63487f96a34f0d487347656aa1\">76efda3</a>)</li>\n<li><strong>examples:</strong> share Flex billing stops only with the affected jobs (<a href=\"https://github.com/openai/openai-python/issues/4523\">#4523</a>) (<a href=\"https://github.com/openai/openai-python/commit/f5ca9f680964057205d0bfbb38fa84c6073182bb\">f5ca9f6</a>)</li>\n<li><strong>examples:</strong> warn about URI and uniqueness constraints in strict schemas (<a href=\"https://github.com/openai/openai-python/issues/4529\">#4529</a>) (<a href=\"https://github.com/openai/openai-python/commit/4918a6b2a3277801799bec60522e2f0f735fa7d9\">4918a6b</a>)</li>\n<li>stop Responses tool runner retries after cancellation (<a href=\"https://github.com/openai/openai-python/issues/4534\">#4534</a>) (<a href=\"https://github.com/openai/openai-python/commit/2e6187e21368ab838aa9d866517fe7908d441644\">2e6187e</a>)</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>api:</strong> correct audio and image reference examples (<a href=\"https://github.com/openai/openai-python/issues/4505\">#4505</a>) (<a href=\"https://github.com/openai/openai-python/commit/dfe4ff4872772b15233c6a1c19b9f4282a24f6a8\">dfe4ff4</a>)</li>\n<li><strong>deps:</strong> bump googleapis/release-please-action from 5.0.0 to 5.0.2 (<a href=\"https://github.com/openai/openai-python/issues/4540\">#4540</a>) (<a href=\"https://github.com/openai/openai-python/commit/08edeb363e3d929b652c71e6159f4a0b98d49526\">08edeb3</a>)</li>\n<li><strong>deps:</strong> bump openai/codex-action from 1.14 to 1.15 (<a href=\"https://github.com/openai/openai-python/issues/4539\">#4539</a>) (<a href=\"https://github.com/openai/openai-python/commit/c47415078be877d169057f1d542211bc1f68dbf4\">c474150</a>)</li>\n<li><strong>deps:</strong> bump the codeql group with 2 updates (<a href=\"https://github.com/openai/openai-python/issues/4538\">#4538</a>) (<a href=\"https://github.com/openai/openai-python/commit/04d9d604b4bf573f0f6e118220e5a6c4f89a33a3\">04d9d60</a>)</li>\n</ul>\n<h3>Documentation</h3>\n<ul>\n<li><strong>examples:</strong> Keep deferred Flex jobs within their original retry budget (<a href=\"https://github.com/openai/openai-python/issues/4520\">#4520</a>) (<a href=\"https://github.com/openai/openai-python/commit/1f3fab41ad83790b8303cf5532db8bc162318683\">1f3fab4</a>)</li>\n<li>show how to use openai.Timeout across SDK v2 and v3 (<a href=\"https://github.com/openai/openai-python/issues/4533\">#4533</a>) (<a href=\"https://github.com/openai/openai-python/commit/f8be693bd1fc2c8e4f2e2e8d4270f7b26f93ccb8\">f8be693</a>)</li>\n</ul>",
+    "related_items": [
+      {
+        "confidence": 5,
+        "importance": 2,
+        "source": "OpenAI Python SDK Releases",
+        "source_tier": 1,
+        "title": "v3.76.1",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1"
+      },
+      {
+        "confidence": 5,
+        "importance": 2,
+        "source": "OpenAI Python SDK Releases",
+        "source_tier": 1,
+        "title": "v3.76.0",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0"
+      }
+    ],
+    "source": "OpenAI Python SDK Releases",
+    "source_kind": "github",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "v3.75.0",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0"
+  },
+  {
+    "analysis": {
+      "action": "info",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "官方 GitHub 发布说明可信度高，但仅为小版本补丁，scope 局限于 TUI 流式事件处理与依赖更新，缺少突破性特性或详细影响说明，对多数 Agent/Coding 工作流影响有限。；常规版本/依赖更新降噪。",
+      "summary_cn": "Vercel AI SDK 的 TUI 组件发布 1.0.209 补丁版，新增对 reset-step 流式分片的支持，用于在终端界面中重置步骤状态；同时更新了 ai@7.1.18 等依赖，属于常规小版本修复，对使用 SDK 构建终端 Agent 界面者有一定参考价值。",
+      "tags": [
+        "Agent",
+        "Coding",
+        "SDK",
+        "TUI",
+        "Vercel AI SDK",
+        "发布说明"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 2,
+    "published_at": "2026-12-22T15:49:13Z",
+    "raw_summary": "<h3>Patch Changes</h3>\n<ul>\n<li><a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/c3e7b1f5833d72e39493e5acd38c077b9a153af2\"><tt>c3e7b1f</tt></a>: feat(tui): support <code>reset-step</code> stream part</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/b76cfed5f7b2359e2d6d869ee4fc8fd60da640bd\"><tt>b76cfed</tt></a>]</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/f1338f12d1d36be4ecd327d45a2d565614471991\"><tt>f1338f1</tt></a>]</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/c3e7b1f5833d72e39493e5acd38c077b9a153af2\"><tt>c3e7b1f</tt></a>]\n<ul>\n<li>ai@7.1.18</li>\n</ul>\n</li>\n</ul>",
+    "related_items": [],
+    "source": "Vercel AI SDK Releases",
+    "source_kind": "github",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "@ai-sdk/tui@1.0.209",
+    "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Ftui%401.0.209"
+  },
+  {
+    "analysis": {
+      "action": "可作为 Agent 沙箱部署相关的技术备忘记录，不需高优推送",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "官方 Changelog 可信度高，但只是删除时序与资源释放的行为修复，影响范围局限于 Vercel Sandbox+Vercel Drive 用户，与 Agent 相关但工程价值偏局部，无需代码改动，优先级较低。",
+      "summary_cn": "Vercel 官方更新 Sandbox 删除行为：delete 请求现在会等待当前会话完全停止并释放所挂载资源，删除成功后可立即在新 Sandbox 重挂同一 Vercel Drive，避免此前出现的 409 drive_attached 错误。关闭耗时计入删除请求，与 stop 请求一致，无需改代码或升级。属于 Agent 沙箱基础设施的稳定性改进。",
+      "tags": [
+        "Vercel",
+        "Sandbox",
+        "Agent基础设施",
+        "资源生命周期",
+        "开发者工具"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 2,
+    "published_at": "2026-12-22T11:51:00Z",
+    "raw_summary": "<p><a href=\"https://vercel.com/docs/sandbox\">Vercel Sandbox</a> now waits for the current session to stop and release its attached resources, so you can remount a <a href=\"https://vercel.com/docs/sandbox/concepts/drives\">Vercel Drive</a> as soon as the delete request succeeds.</p><p>Previously, the delete request could return while the session was still shutting down. Trying to mount the same drive on a new sandbox during that time could fail with <code>409 drive_attached</code>.</p><div></div><p>Shutdown time now counts toward the delete request, just as it does for stop requests. No code changes or upgrades are required.</p><p>Learn more about <a href=\"https://vercel.com/docs/sandbox/examples/delete-a-sandbox\">deleting sandboxes</a>.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown\">Read more</a>\n          </p>",
+    "related_items": [],
+    "source": "Vercel Changelog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "Vercel Sandbox deletion now waits for shutdown",
+    "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown"
+  },
+  {
+    "analysis": {
+      "action": "低优先级归档，不单独推送；若团队依赖 Claude Code 可顺手升级，但无需专门跟进或撰写解读。",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "虽来自官方 GitHub 发布页、来源可信度高，但内容仅泛泛提及 bug 修复与可靠性提升，无具体功能、性能或安全问题信息，对 Agent/Coding 研究与实践的增量价值很低。；已合并同事件来源：Anthropic Claude Code Releases。",
+      "summary_cn": "Anthropic 官方 Claude Code 仓库发布 v2.1.357 版本，变更日志仅列出一条“Bug fixes and reliability improvements”，未披露具体修复项、影响模块或已知问题。属于常规维护性小版本更新，缺乏可验证的技术细节。",
+      "tags": [
+        "Coding",
+        "Claude Code",
+        "版本发布",
+        "维护更新"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-23T03:05:04Z",
+    "raw_summary": "<h2>What's changed</h2>\n<ul>\n<li>Bug fixes and reliability improvements</li>\n</ul>",
+    "related_items": [
+      {
+        "confidence": 5,
+        "importance": 2,
+        "source": "Anthropic Claude Code Releases",
+        "source_tier": 1,
+        "title": "v2.1.356",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+      }
+    ],
+    "source": "Anthropic Claude Code Releases",
+    "source_kind": "github",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "v2.1.357",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+    "analysis": {
+      "action": "info",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "来源为 GitHub 官方 Release，可信度高；但变更为单一 API 展示改进与 dev 依赖升级，缺乏 Agent、Coding、RAG、Eval、Reasoning 等方向的新能力或重大影响，优先级低。；常规版本/依赖更新降噪。；已合并同事件来源：OpenAI Node SDK Releases。",
+      "summary_cn": "OpenAI Node SDK 发布 v7.82.0：新增 API 能力，可展示哪些项目速率限制继承自组织默认值；同时将开发依赖 oxlint 从 1.95.0 升级至 1.97.0。属于小型维护版本，主要影响限流配置可观测性与工具链版本。",
+      "tags": [
+        "OpenAI",
+        "Node SDK",
+        "API",
+        "速率限制",
+        "版本发布"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-23T00:36:56Z",
+    "raw_summary": "<h2><a href=\"https://github.com/openai/openai-node/compare/v7.81.0...v7.82.0\">7.82.0</a> (2026-12-23)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> show which project rate limits inherit organization defaults (<a href=\"https://github.com/openai/openai-node/issues/3353\">#3353</a>) (<a href=\"https://github.com/openai/openai-node/commit/11ee62fb14620238f8a148a86735f4debc95baf4\">11ee62f</a>)</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>deps-dev:</strong> bump oxlint from 1.95.0 to 1.97.0 (<a href=\"https://github.com/openai/openai-node/issues/3348\">#3348</a>) (<a href=\"https://github.com/openai/openai-node/commit/dccd948d69479a6cac53bf1d81d68d4a182c2574\">dccd948</a>)</li>\n</ul>",
+    "related_items": [
+      {
+        "confidence": 5,
+        "importance": 2,
+        "source": "OpenAI Node SDK Releases",
+        "source_tier": 1,
+        "title": "v7.81.0",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.81.0"
+      },
+      {
+        "confidence": 5,
+        "importance": 1,
+        "source": "OpenAI Node SDK Releases",
+        "source_tier": 1,
+        "title": "v7.82.1",
+        "url": "https://github.com/openai/openai-node/releases/tag/v7.82.1"
+      }
+    ],
+    "source": "OpenAI Node SDK Releases",
+    "source_kind": "github",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "v7.82.0",
+    "url": "https://github.com/openai/openai-node/releases/tag/v7.82.0"
+  },
+  {
+    "analysis": {
+      "action": "无需深入跟进，可简要记录；对构建前端埋点或分析体系有参考价值时再查阅官方文档。",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "属于 Vercel 官方产品配置项更新，可信度高，但与 Agent、Coding、RAG、Eval、Reasoning 等核心关注方向关联较弱，仅对产品分析埋点有有限参考价值，不构成高优先级信息。",
+      "summary_cn": "Vercel 官方更新 Web Analytics 自定义事件属性上限：Pro 团队从 2 个提升至 32 个，Web Analytics Plus 与 Enterprise 团队从 8 个提升至 64 个，便于单个事件携带更丰富上下文。超出限制的事件将被丢弃而非截断，单事件数据上限仍为 4 KB，且自定义事件上报需 Pro 或 Enterprise 计划并启用 Web Analytics。",
+      "tags": [
+        "Vercel",
+        "Web Analytics",
+        "产品更新",
+        "可观测性"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-22T16:26:00Z",
+    "raw_summary": "<p><a href=\"https://vercel.com/docs/analytics/custom-events\">Custom events</a> in Vercel <a href=\"https://vercel.com/docs/analytics\">Web Analytics</a> now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). </p><p>Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out.</p><p>A custom event that exceeds its property limit is discarded rather than truncated. Each event's data is capped at 4,096 bytes (4 KB). </p><p>Reporting custom events requires a Pro or Enterprise plan with Web Analytics enabled on the project. </p><p>Learn more in the <a href=\"https://vercel.com/docs/analytics/limits-and-pricing\">Web Analytics limits and pricing</a> documentation.</p>\n          <p class=\"more\">\n            <a href=\"https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties\">Read more</a>\n          </p>",
+    "related_items": [],
+    "source": "Vercel Changelog",
+    "source_kind": "official",
+    "source_priority": 4,
+    "source_tier": 1,
+    "title": "Web Analytics custom events now support up to 64 properties",
+    "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties"
+  },
+  {
+    "analysis": {
+      "action": "info",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "未调用 LLM，使用来源可信度和标题关键词做保守判断。；常规版本/依赖更新降噪。",
+      "summary_cn": "Patch Changes\n\nUpdated dependencies [d2f44df]\nUpdated dependencies [c3e7b1f]\n\n@ai-sdk/harness@2.0.12\n\n\n",
+      "tags": [
+        "AI",
+        "github",
+        "待复查"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "repo",
+    "force_high": false,
+    "heuristic_score": 3,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-22T15:49:18Z",
+    "raw_summary": "<h3>Patch Changes</h3>\n<ul>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/d2f44df9b3bd8c1e2a49a8068f92b970f8c6de9c\"><tt>d2f44df</tt></a>]</li>\n<li>Updated dependencies [<a class=\"commit-link\" href=\"https://github.com/vercel/ai/commit/c3e7b1f5833d72e39493e5acd38c077b9a153af2\"><tt>c3e7b1f</tt></a>]\n<ul>\n<li>@ai-sdk/harness@2.0.12</li>\n</ul>\n</li>\n</ul>",
+    "related_items": [],
+    "source": "Vercel AI SDK Releases",
+    "source_kind": "github",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "@ai-sdk/workflow-harness@1.0.224",
+    "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.224"
+  },
+  {
+    "analysis": {
+      "action": "忽略",
+      "confidence": 5,
+      "importance": 2,
+      "reason": "官方来源可信度高，但主题仅为办公室开设与区域客户案例，无技术细节或可复用方法，与用户关注的 Agent、Coding、RAG、Eval、Reasoning 无直接关联，不值得进入优先跟踪。",
+      "summary_cn": "OpenAI 宣布在多伦多设立加拿大办公室并启动本地招聘，同时介绍加拿大企业如何用 AI 管理库存、审阅财务文档。该内容属于公司业务扩张与落地案例宣传，未涉及模型、Agent、Coding、RAG、Eval 或 Reasoning 等技术进展，信息价值有限。",
+      "tags": [
+        "OpenAI",
+        "企业AI应用",
+        "商业扩张",
+        "加拿大",
+        "官方公告"
+      ]
+    },
+    "backfilled_from_cache": false,
+    "category": "product",
+    "force_high": false,
+    "heuristic_score": 5,
+    "manual_input": false,
+    "manual_source": null,
+    "manual_tags": [],
+    "preference_score": 0,
+    "published_at": "2026-12-22T00:00:00Z",
+    "raw_summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+    "related_items": [],
+    "source": "OpenAI News",
+    "source_kind": "official",
+    "source_priority": 5,
+    "source_tier": 1,
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+  }
+]
