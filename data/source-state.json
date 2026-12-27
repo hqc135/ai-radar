@@ -1,27 +1,21 @@
 {
   "last_quality": {
     "content_health": "ok",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "needs_review": false,
     "reasons": [
+      "低质量 release 占比 38% 偏高，下一轮会压低噪音源限额。",
+      "新内容偏少，已自动把回看窗口扩展到 72 小时。",
+      "从近期缓存补入 3 条，避免重复运行后日报变空。",
       "信息源抓取异常：失败 0 个，警告 1 个。"
     ],
-    "score": 99
+    "score": 87
   },
   "sources": {
     "Ahead of AI": {
-      "effective_items_7d": 1,
+      "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -123,6 +117,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -133,22 +136,13 @@
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 2
+      "output_items_7d": 1
     },
     "Anthropic Claude Code Releases": {
       "current_adjusted_daily_limit": 4,
       "effective_items_7d": 1,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -250,6 +244,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -267,15 +270,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-14",
           "effective_items": 0,
           "failed": 0,
@@ -376,6 +370,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -394,15 +397,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-14",
           "effective_items": 0,
           "failed": 0,
@@ -509,6 +503,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -519,15 +522,6 @@
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -629,6 +623,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -646,15 +649,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-14",
           "effective_items": 0,
           "failed": 0,
@@ -755,6 +749,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -772,15 +775,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-14",
           "effective_items": 0,
           "failed": 0,
@@ -887,6 +881,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -898,15 +901,6 @@
       "effective_items_7d": 1,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -1014,6 +1008,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -1025,15 +1028,6 @@
       "effective_items_7d": 1,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 2,
@@ -1141,6 +1135,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -1151,15 +1154,6 @@
       "effective_items_7d": 1,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -1267,6 +1261,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -1277,15 +1280,6 @@
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -1393,6 +1387,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -1404,15 +1407,6 @@
       "effective_items_7d": 2,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -1520,6 +1514,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -1528,18 +1531,9 @@
     },
     "LangChain Blog": {
       "current_adjusted_daily_limit": 6,
-      "effective_items_7d": 18,
+      "effective_items_7d": 20,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 1,
-          "failed": 0,
-          "must_read_items": 1,
-          "noise_items": 0,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -1647,25 +1641,25 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 3,
+          "failed": 0,
+          "must_read_items": 3,
+          "noise_items": 0,
+          "output_items": 3,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 18
+      "output_items_7d": 20
     },
     "LangChain Changelog": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 1
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -1773,6 +1767,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 1
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 1
         }
       ],
       "noise_items_7d": 0,
@@ -1784,15 +1787,6 @@
       "effective_items_7d": 2,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 2,
-          "output_items": 2,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -1900,26 +1894,26 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
-        }
-      ],
-      "noise_items_7d": 4,
-      "noise_ratio_7d": 0.667,
-      "output_items_7d": 6
-    },
-    "Latent Space": {
-      "current_adjusted_daily_limit": 5,
-      "effective_items_7d": 6,
-      "failures_7d": 0,
-      "history": [
+        },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
+          "noise_items": 1,
+          "output_items": 1,
           "warning": 0
-        },
+        }
+      ],
+      "noise_items_7d": 5,
+      "noise_ratio_7d": 0.714,
+      "output_items_7d": 7
+    },
+    "Latent Space": {
+      "current_adjusted_daily_limit": 5,
+      "effective_items_7d": 7,
+      "failures_7d": 0,
+      "history": [
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -2027,25 +2021,25 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 1,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 6
+      "output_items_7d": 7
     },
     "LlamaIndex Blog": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -2147,6 +2141,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2164,15 +2167,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
-        {
           "date": "2026-12-14",
           "effective_items": 0,
           "failed": 0,
@@ -2279,6 +2273,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -2289,15 +2292,6 @@
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -2405,6 +2399,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -2415,15 +2418,6 @@
       "effective_items_7d": 1,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -2531,6 +2525,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 1,
@@ -2542,15 +2545,6 @@
       "effective_items_7d": 8,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 1,
-          "failed": 0,
-          "must_read_items": 1,
-          "noise_items": 0,
-          "output_items": 1,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -2658,6 +2652,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -2666,18 +2669,9 @@
     },
     "OpenAI Node SDK Releases": {
       "current_adjusted_daily_limit": 2,
-      "effective_items_7d": 1,
+      "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -2779,6 +2773,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2788,23 +2791,14 @@
         }
       ],
       "noise_items_7d": 1,
-      "noise_ratio_7d": 0.5,
-      "output_items_7d": 2
+      "noise_ratio_7d": 1.0,
+      "output_items_7d": 1
     },
     "OpenAI Python SDK Releases": {
       "current_adjusted_daily_limit": 4,
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 1,
@@ -2906,6 +2900,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -2920,18 +2923,9 @@
     },
     "Simon Willison AI": {
       "current_adjusted_daily_limit": 5,
-      "effective_items_7d": 5,
+      "effective_items_7d": 4,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 1,
@@ -3039,25 +3033,25 @@
           "noise_items": 0,
           "output_items": 1,
           "warning": 0
-        }
-      ],
-      "noise_items_7d": 0,
-      "noise_ratio_7d": 0.0,
-      "output_items_7d": 5
-    },
-    "The Gradient": {
-      "effective_items_7d": 0,
-      "failures_7d": 0,
-      "history": [
+        },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
-        },
+        }
+      ],
+      "noise_items_7d": 0,
+      "noise_ratio_7d": 0.0,
+      "output_items_7d": 4
+    },
+    "The Gradient": {
+      "effective_items_7d": 0,
+      "failures_7d": 0,
+      "history": [
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -3159,6 +3153,15 @@
         },
         {
           "date": "2026-12-26",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
           "effective_items": 0,
           "failed": 0,
           "must_read_items": 0,
@@ -3177,15 +3180,6 @@
       "failures_7d": 0,
       "history": [
         {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 2,
-          "output_items": 2,
-          "warning": 0
-        },
-        {
           "date": "2026-12-14",
           "effective_items": 0,
           "failed": 0,
@@ -3292,6 +3286,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 2,
+          "output_items": 2,
+          "warning": 0
         }
       ],
       "noise_items_7d": 12,
@@ -3303,15 +3306,6 @@
       "effective_items_7d": 14,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 2,
-          "failed": 0,
-          "must_read_items": 1,
-          "noise_items": 0,
-          "output_items": 3,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -3419,25 +3413,25 @@
           "noise_items": 0,
           "output_items": 1,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 1,
+          "failed": 0,
+          "must_read_items": 1,
+          "noise_items": 0,
+          "output_items": 1,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
       "noise_ratio_7d": 0.0,
-      "output_items_7d": 20
+      "output_items_7d": 19
     },
     "Windsurf Changelog": {
       "effective_items_7d": 0,
       "failures_7d": 0,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 0,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -3545,6 +3539,15 @@
           "noise_items": 0,
           "output_items": 0,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -3552,19 +3555,10 @@
       "output_items_7d": 0
     },
     "arXiv cs.AI": {
-      "current_adjusted_daily_limit": 4,
+      "current_adjusted_daily_limit": 6,
       "effective_items_7d": 9,
-      "failures_7d": 3,
+      "failures_7d": 2,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 1,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 6,
@@ -3672,6 +3666,15 @@
           "noise_items": 0,
           "output_items": 5,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -3681,17 +3684,8 @@
     "arXiv cs.CL": {
       "current_adjusted_daily_limit": 4,
       "effective_items_7d": 3,
-      "failures_7d": 3,
+      "failures_7d": 2,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 1,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 0,
@@ -3799,6 +3793,15 @@
           "noise_items": 0,
           "output_items": 4,
           "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
+          "warning": 0
         }
       ],
       "noise_items_7d": 0,
@@ -3808,17 +3811,8 @@
     "arXiv cs.LG": {
       "current_adjusted_daily_limit": 4,
       "effective_items_7d": 1,
-      "failures_7d": 3,
+      "failures_7d": 2,
       "history": [
-        {
-          "date": "2026-12-13",
-          "effective_items": 0,
-          "failed": 1,
-          "must_read_items": 0,
-          "noise_items": 0,
-          "output_items": 0,
-          "warning": 0
-        },
         {
           "date": "2026-12-14",
           "effective_items": 5,
@@ -3925,6 +3919,15 @@
           "must_read_items": 0,
           "noise_items": 0,
           "output_items": 3,
+          "warning": 0
+        },
+        {
+          "date": "2026-12-27",
+          "effective_items": 0,
+          "failed": 0,
+          "must_read_items": 0,
+          "noise_items": 0,
+          "output_items": 0,
           "warning": 0
         }
       ],
