@@ -1,0 +1,54 @@
+{
+  "archive_path": "data/items/2026-12-31.json",
+  "backfill_items": 0,
+  "candidates_new": 11,
+  "candidates_selected": 10,
+  "candidates_total": 18,
+  "content_health": "ok",
+  "estimated_llm_tokens": 10000,
+  "fallback_items": 0,
+  "fallback_lookback_used": false,
+  "health_reasons": [
+    "今日必看为空，可能需要扩大回看或提高高贡献源权重。",
+    "信息源抓取异常：失败 0 个，警告 1 个。"
+  ],
+  "llm_failed": 0,
+  "llm_planned": 10,
+  "llm_succeeded": 10,
+  "lookback_hours": 36,
+  "low_quality_release_items": 3,
+  "low_quality_release_ratio": 0.3,
+  "manual_items": 0,
+  "must_read_items": 0,
+  "output_items": 10,
+  "output_path": "notes/daily/2026-12-31.md",
+  "quality_needs_review": false,
+  "quality_score": 84,
+  "quality_signals": {
+    "backfill_items": 0,
+    "fallback_lookback_used": false,
+    "low_quality_release_items": 3,
+    "low_quality_release_ratio": 0.3,
+    "min_daily_items": 8,
+    "must_read_items": 0,
+    "output_items": 10,
+    "source_warnings": 1,
+    "sources_failed": 0
+  },
+  "rss_items": 18,
+  "source_adjustments": {
+    "LangChain Blog": 6,
+    "Vercel AI SDK Releases": 2,
+    "Vercel Changelog": 6,
+    "arXiv cs.AI": 6,
+    "arXiv cs.CL": 6
+  },
+  "source_failures": [],
+  "source_warning_names": [
+    "LangChain Changelog"
+  ],
+  "source_warnings": 1,
+  "sources_failed": 0,
+  "sources_success": 26,
+  "sources_total": 26
+}
